@@ -8,7 +8,7 @@
 We take a Heltec Lora 32 v2.3 (ESP32 with  Lora Module) as the brain and wireless communicator. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and offers also the possibility to do firmware updates OTA (over the air).
 
 ### TTL to RS485
-The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection.
+The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection. For the display the TTL to RS485 is mainly used to receive commands from the controller.
 
 ### PCA9685
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
@@ -19,6 +19,22 @@ The Mosfet Modules are used to switch on and off the LED Modules and the horn. M
 
 ## Functional Overview - Controller
 
+![functional overview controller](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_controller.svg)
+
+### Micro Controller
+We take a Heltec Lora 32 v2.3 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and offers also the possibility to do firmware updates OTA (over the air).
+
+### TP4056
+The TP4056 is for charging management for the lipo. The Lora 32 has it´s own charger, but it was not possible to find a good solution to enable charging but switching off the Lora 32, so we chose the tp4056 for this job.
+
+### LDO SOT23-5
+The low-dropout regulator is regulating the fluctuating voltage from the lipo down to 3.3V for the input of the Lora 32.
+
+### TTL to RS485
+The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection. In the RS485 junction the TTL to RS485 modules are mainly used to send commands to the displays. We have three possible RS485 outputs so we can connect max 3 Displays via wire.
+
+### Ethernet Sockets and Wires
+We use Ethernet sockets and wires because they are very suitable to transmit RS485 messages and easy available.
 
 ## LEDs
 
