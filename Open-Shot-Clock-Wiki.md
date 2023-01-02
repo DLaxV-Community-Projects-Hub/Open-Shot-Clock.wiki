@@ -1,4 +1,4 @@
-Welcome to the Open-Shot-Clock wiki!
+Welcome to the Open-Shot-Clock wiki! 
 
 The Open Shot Clock project is part of the DLaxV (Deutscher Lacrosse Verband/German Lacrosse Assoziation) - Shot Clock Initiative. We at the DLaxV want to make the lacrosser's life easier. There are so many difficulties like decreasing participation inside teams due to corona crisis and others, equipment issues should not be an additional one. But there are almost none options in the market to buy professional shot clocks even after the official start of Sixes Lacrosse worldwide. If you are lucky and find one they do not even meet all the requirements you have for a shot clock.
 
