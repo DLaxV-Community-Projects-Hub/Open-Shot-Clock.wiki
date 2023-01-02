@@ -2,7 +2,7 @@
 
 In this project we faced some technology challenges so we decided we need at minimum three development stages to be sure to maintain sufficient testing to make the best design decisions and meet the high requirements.
 
-Most challenging parts:
+# Most challenging parts
 - find suitable LEDs and a good way to drive them
 - choose a reliable wireless connection technology
 - add a cheap and easy cable-connection technology
