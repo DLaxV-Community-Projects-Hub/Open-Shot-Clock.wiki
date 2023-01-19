@@ -19,7 +19,7 @@ The Shot-Clock-App is also open source. You can find it also on GitHub:
 - [web client](https://github.com/Shot-Clock-DLaxV/shotclock-web-client)
 - [server](https://github.com/Shot-Clock-DLaxV/shotclock-web-server)
 
-The development of Shot-Clock-App is sponsored by [World Lacrosse](https://worldlacrosse.sport/)
+The development is sponsored by [World Lacrosse](https://worldlacrosse.sport/)
 
 To use the app go here:
 
