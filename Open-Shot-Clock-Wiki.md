@@ -2,12 +2,12 @@
 
 The Open Shot Clock project is part of the [DLaxV](https://dlaxv.de/) (Deutscher Lacrosse Verband/German Lacrosse Assoziation) - Shot Clock Initiative. We at the DLaxV want to make the lacrosser's life easier. There are so many difficulties like decreasing participation inside teams due to corona crisis and others, equipment issues should not be an additional one. But there are almost none options in the market to buy professional shot clocks, even after the official start of Sixes Lacrosse worldwide. If you are lucky and find one they do not even meet all the requirements you normaly have for a shot clock as a lacrosse team.
 
-In the trouble of starting the first official Sixes league in Germany in 2021 without sufficient shot clock equipment we helped ourselves and developed our own DIY Shot Clock. From the beging the project was planned as a community enabler to minimize barriers and maximize the lacrosse experience so it was totally clear to us we have to share our design. We hope we can help lacrosse teams worldwide with our efforts.
+In the trouble of starting the first official Sixes league in Germany in 2021 without sufficient shot clock equipment we helped ourselves and developed our own DIY Shot Clock. From the beging the project was planned as a community enabler to minimize barriers and maximize the lacrosse experience so it was totally clear we have to share our design. We hope we can help lacrosse teams worldwide with our efforts.
 
 
 # DLaxV Shot Clock - Initiative
 
-In the development of initiative it got clear that building a DIY Shot Clock which meets all requirements would always be a more or less large investment. We know money in lacrosse is always a issue so we faced this challenge and decided to split our project into two branches, one for a hardware shot clock - the Open-Shot-Clock, and one for a web-based application. The Shot-Clock-App is totally free of charge and can be used by everyone just using devices everybody has ready to hand and which have internet connection like smartphones, tablets and laptops. 
+In the development of our initiative it got more and more clear that building a DIY Shot Clock which meets all requirements would always be a more or less large investment. We know money in lacrosse is always a issue so we faced this challenge and decided to split our project into two branches, one for a hardware shot clock - the Open-Shot-Clock, and one for a web-based application. The Shot-Clock-App is totally free of charge and can be used by everyone just using devices everybody has ready to hand and which have internet connection like smartphones, tablets and laptops. 
 
 ![](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/shot_clock_initiative_hardware.svg)
 
