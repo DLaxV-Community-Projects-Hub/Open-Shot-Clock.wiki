@@ -7,6 +7,13 @@ In the trouble of starting the first official Sixes league in Germany in 2021 wi
 
 # DLaxV Shot Clock - Initiative
 
+In the development of initiative it got clear that building a DIY Shot Clock which meets all requirements would always be a more or less large investment. We know money in lacrosse is always a issue so we faced this challenge and decided to split our project into two branches, one for a hardware shot clock - the Open-Shot-Clock, and one for a web-based application. The Shot-Clock-App is totally free of charge and can be used by everyone just using devices everybody has ready to hand and which have internet connection like smartphones, tablets and laptops. 
+
 ![](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/shot_clock_initiative_hardware.svg)
+
+
+# Shot Clock App
+
+Have al look to our 
 
 Sticks up!
