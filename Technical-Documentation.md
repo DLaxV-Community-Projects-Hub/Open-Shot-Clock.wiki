@@ -22,6 +22,9 @@ The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We
 
 [Technical Documentation by Adafruit](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
 
+
+### Functional Overview - Controller
+
 ![functional overview controller](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_controller.svg)
 
 #### Micro Controller
@@ -41,7 +44,15 @@ The low-dropout regulator is regulating the fluctuating voltage from the lipo do
 The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection. In the RS485 junction the TTL to RS485 modules are mainly used to send commands to the displays. We have three possible RS485 outputs so we can connect max 3 Displays via wire.
 
 #### Ethernet Sockets and Wires
-We use Ethernet sockets and wires because they are very suitable to transmit RS485 messages and easy available.
+We use Ethernet sockets and wires because they are very suitable to transmit RS485 messages, easily available and there are many matching accessories like cable-pull-reliefs.
+
+
 
 ### LEDs
+
+As LEDs we use pre-manufactured single color 12V 7-segment LED-modules. The only ones we could find are imported form china via AliExpress. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best option as a compromise between cost, brightness/visibility and handling. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright then the white and the red ones, but eventually they could work too, but they are not recommended by us. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us.
+
+[10"-7-segment-LED-modules](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu)
+
+
 
