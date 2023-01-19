@@ -23,6 +23,6 @@ The Shot-Clock-App is sponsored by [World Lacrosse](https://worldlacrosse.sport/
 
 To use the app go here:
 
-[Shot-Clock_App](https://shotclock.dlaxv.de/)
+[Shot-Clock-App](https://shotclock.dlaxv.de/)
 
 Sticks up!
