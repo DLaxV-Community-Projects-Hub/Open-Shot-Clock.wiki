@@ -7,7 +7,7 @@
 ![functional overview display](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_display.svg)
 
 #### Micro Controller
-We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
+We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update th pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
@@ -21,6 +21,12 @@ The TTL to RS485 module is connected to the Lora 32 via serial. It offers a seco
 
 #### PCA9685
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
+
+#### Mosfet Modules
+We use 4 mosfet-modules of the type YYNMOS-4 with 4 channels each. So in sum we have 16 of the 12V-PWM channels available. 14 of them are used to drive the two 7-segment-LED-digits, one is used to drive the horn and one is actual free. It is reserved for driving a fan to maintain cooling the inside of the case (if this is proved necessary by testing).
+
+For more information check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
+
 
 [Technical Documentation by Adafruit](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
 
