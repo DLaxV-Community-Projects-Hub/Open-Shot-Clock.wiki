@@ -4,9 +4,9 @@ The Open Shot Clock project is part of the DLaxV (Deutscher Lacrosse Verband/Ger
 
 In the trouble of starting the first official Sixes league in Germany in 2021 without sufficient shot clock equipment we helped ourselves and developed our own DIY Shot Clock. From the beging the project was planned as a community enabler to minimize barriers and maximize the lacrosse experience so it was totally clear to us we have to share our design. We hope we can help lacrosse teams worldwide with our efforts.
 
-Sticks up!
 
 # DLaxV Shot Clock - Initiative
 
 ![](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/shot_clock_initiative_hardware.svg)
 
+Sticks up!
