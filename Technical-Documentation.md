@@ -11,7 +11,7 @@ We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireles
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
-[Hardware Updates Log (pinouts and schematics](https://docs.heltec.org/en/node/esp32/dev-board/hardware_update_log.html#wifi-lora-32-hardware-update-logs)
+[Hardware Updates Log (pinouts and schematics)](https://docs.heltec.org/en/node/esp32/dev-board/hardware_update_log.html#wifi-lora-32-hardware-update-logs)
 
 
 #### TTL to RS485
