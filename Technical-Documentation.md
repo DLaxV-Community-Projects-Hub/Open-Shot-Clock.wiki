@@ -1,6 +1,10 @@
 # Mark3
 
+The Mark3 is the current design state. In the following documentation we try to give you some additional technical information on how the Open Shot Clock is designed and build.
+
+
 ## Electronics
+
 
 ### Functional Overview - Display
 
