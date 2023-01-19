@@ -10,7 +10,7 @@ The Mark3 is the current design state. In the following documentation we try to 
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
 
 ### The Frame
-The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have a groove of 8 mm wide.
+The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have a groove of 8 mm wide. In the future we plan to develop a  frame made of phenolic resin coated plywood as a design option to reduce building costs.
 
 #### Extrusion Profile
 ![extrusion profile](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
