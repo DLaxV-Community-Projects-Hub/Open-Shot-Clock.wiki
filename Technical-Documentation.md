@@ -66,5 +66,12 @@ As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only
 
 [10"-7-segment-LED-modules](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu)
 
+## Case Hardware
+
+### Overview
+
+![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
+
+### The Frame
 
 
