@@ -73,8 +73,15 @@ As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
 
 ### The Frame
-The Frame is build of aluminium extrusion profiles connected be 3d-printed corner joints. The profiles have a nut
+The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have a groove of 8 mm wide.
 
+#### Extrusion Profile
 ![extrusion profile](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
 
+The profiles are maximal durable and easy to machine.
 
+#### Corner Joints
+![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
+Corner_Joints.JPG
+
+The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added.
