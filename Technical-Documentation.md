@@ -82,6 +82,20 @@ The profiles are maximal durable and easy to machine.
 
 #### Corner Joints
 ![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
-Corner_Joints.JPG
 
-The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added.
+The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added. For printing the corner joints heat and impact resistant material recommended.
+
+### Plates
+
+![plates](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Plates.JPG)
+
+#### Front Plate
+Due to good impact resistance and durability we use 4 mm thick transparent polycarbonate plates.
+
+#### Base Plate
+For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it.
+
+### Back Plate
+For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine.
+
+
