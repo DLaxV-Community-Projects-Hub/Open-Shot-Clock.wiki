@@ -15,7 +15,7 @@ We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireles
 
 
 #### TTL to RS485
-The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection. For the display the TTL to RS485 is mainly used to receive commands from the controller.
+The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is much more stable and reliable as the wireless Lora connection. For the display the TTL to RS485 is mainly used to receive commands from the controller.
 
 #### PCA9685
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
