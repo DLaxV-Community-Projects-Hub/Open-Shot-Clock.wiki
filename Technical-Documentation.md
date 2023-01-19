@@ -21,7 +21,7 @@ The TTL to RS485 module is connected to the Lora 32 via serial. It offers a seco
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
 
 #### Mosfet Modules
-The Mosfet Modules are used to switch on and off the LED Modules and the horn. Mosfets are also capable to dimm the LED so we can adjust the brightness when we use the LEDs indoor.
+The Mosfet Modules are used to switch on and off the 14 LED Modules and the horn. Mosfets are also capable to dimm the LED so we can adjust the brightness by changing the PWM signal from the PCA9685 when we use the LEDs indoor. Theoretically the last of the 16 outputs can be used as the supply for a fan in terms of cooling the inside of the case (if neccessary).
 
 
 ### Functional Overview - Controller
