@@ -14,6 +14,15 @@ In the development of initiative it got clear that building a DIY Shot Clock whi
 
 # Shot Clock App
 
-Have al look to our 
+The Shot-Clock-App is also open source. You can find it also on GitHub:
+
+- ![web client](https://github.com/Shot-Clock-DLaxV/shotclock-web-client)
+- ![server](https://github.com/Shot-Clock-DLaxV/shotclock-web-server)
+
+The Shot-Clock-App is sponsored by ![World Lacrosse](https://worldlacrosse.sport/)
+
+To use the app go here:
+
+![Shot-Clock_App](https://shotclock.dlaxv.de/)
 
 Sticks up!
