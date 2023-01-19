@@ -3,8 +3,40 @@
 The Mark3 is the current design state. In the following documentation we try to give you some additional technical information on how the Open Shot Clock is designed and build.
 
 
-## Electronics
+## Case Hardware
 
+### Overview
+
+![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
+
+### The Frame
+The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have a groove of 8 mm wide.
+
+#### Extrusion Profile
+![extrusion profile](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
+
+The profiles are maximal durable and easy to machine.
+
+#### Corner Joints
+![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
+
+The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added. For printing the corner joints heat and impact resistant material recommended.
+
+### Plates
+
+![plates](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Plates.JPG)
+
+#### Front Plate
+Due to good impact resistance and durability we use 4 mm thick transparent polycarbonate plates.
+
+#### Base Plate
+For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it.
+
+#### Back Plate
+For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine.
+
+
+## Electronics
 
 ### Functional Overview - Display
 
@@ -65,37 +97,4 @@ We use Ethernet sockets and wires because they are very suitable to transmit RS4
 As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only ones we could find are imported form China via AliExpress. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. (Attention!! At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test this by testing it with a 12v supply.) They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best option as a compromise between cost, brightness/visibility and handling. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright then the white and the red ones, but eventually they could work too, but they are not recommended by us. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us.
 
 [10"-7-segment-LED-modules](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu)
-
-## Case Hardware
-
-### Overview
-
-![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
-
-### The Frame
-The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have a groove of 8 mm wide.
-
-#### Extrusion Profile
-![extrusion profile](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
-
-The profiles are maximal durable and easy to machine.
-
-#### Corner Joints
-![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
-
-The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added. For printing the corner joints heat and impact resistant material recommended.
-
-### Plates
-
-![plates](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Plates.JPG)
-
-#### Front Plate
-Due to good impact resistance and durability we use 4 mm thick transparent polycarbonate plates.
-
-#### Base Plate
-For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it.
-
-### Back Plate
-For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine.
-
 
