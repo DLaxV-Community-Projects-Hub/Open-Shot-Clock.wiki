@@ -13,6 +13,8 @@ We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireles
 
 [Hardware Updates Log (pinouts and schematics)](https://docs.heltec.org/en/node/esp32/dev-board/hardware_update_log.html#wifi-lora-32-hardware-update-logs)
 
+#### Step Down
+For regulating the fluctuating voltage  (11V ~ 13V) from the batterie to the 3.3V level of the Micro Controller and other components we use LM2596S DC-DC regulator-modules. For the LEDs and the Horn it is not necessary to regulate the voltage.
 
 #### TTL to RS485
 The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is much more stable and reliable as the wireless Lora connection. For the display the TTL to RS485 is mainly used to receive commands from the controller.
