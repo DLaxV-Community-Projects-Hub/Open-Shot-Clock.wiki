@@ -22,13 +22,13 @@ The TTL to RS485 module is connected to the Lora 32 via serial. It offers a seco
 #### PCA9685
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
 
+[Technical Documentation by Adafruit](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
+
 #### Mosfet Modules
 We use 4 mosfet-modules of the type YYNMOS-4 with 4 channels each. So in sum we have 16 of the 12V-PWM channels available. 14 of them are used to drive the two 7-segment-LED-digits, one is used to drive the horn and one is actual free. It is reserved for driving a fan to maintain cooling the inside of the case (if this is proved necessary by testing).
 
-For more information check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
+For more information about YYNMOS-4 mosfet-modules check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
 
-
-[Technical Documentation by Adafruit](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
 
 
 ### Functional Overview - Controller
