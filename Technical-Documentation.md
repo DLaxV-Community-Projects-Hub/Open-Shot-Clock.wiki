@@ -98,3 +98,17 @@ As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only
 
 [10"-7-segment-LED-modules](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu)
 
+## 3D Printing
+
+We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. 
+
+For most (structural) parts we used the [extrudr® BDP ø1.75mm Greentec PRO CARBON](https://www.amazon.de/extrudr%C2%AE-%C3%B81-75mm-0-8kg-Greentec-Carbon/dp/B07R6TDJ1L?pd_rd_w=HgGCa&content-id=amzn1.sym.995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_p=995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_r=T7D9C822Z4E1YM986XE0&pd_rd_wg=YbhJX&pd_rd_r=ada2d944-da36-4d1b-bc0a-382866a7fe6d&pd_rd_i=B07R6TDJ1L&psc=1&ref_=pd_bap_d_grid_rp_0_1_t) filament. It is specified as durable agains heat and also impact resistant due to the carbon infill. But you can use any other material which meets the above mentioned requirements. Please let us know, if you tested other materials postivly.
+
+For most sealings we used ...
+
+Following you can find some examples of settings we used to print prototype parts:
+
+to be continued...
+
+
+
