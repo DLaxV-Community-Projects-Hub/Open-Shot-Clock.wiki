@@ -12,7 +12,7 @@ In the development of our initiative it got more and more clear that building a 
 ![](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/shot_clock_initiative_hardware.svg)
 
 
-# Shot Clock App
+# Shot Clock Web App
 
 The Shot-Clock-App is also open source. You can find it here on GitHub:
 
@@ -23,6 +23,6 @@ The development is sponsored by [World Lacrosse](https://worldlacrosse.sport/)
 
 To use the app go here:
 
-[Shot-Clock-App](https://shotclock.dlaxv.de/)
+[Shot Clock Web App](https://shotclock.dlaxv.de/)
 
 Sticks up!
