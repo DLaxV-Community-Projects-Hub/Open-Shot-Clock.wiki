@@ -100,9 +100,29 @@ As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only
 
 ## 3D Printing
 
-We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. 
+The 3d printing files you can find in the documentation folder. We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. When using filament with carbon additives you should use a hardened steel nozzle with a proper diameter. I used a 0.6mm [Nozzle X](https://www.amazon.de/gp/product/B07WX479Z2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Genuine with no issues up to date. For slicing I used PrusaSlicer 2.5.0.
 
-For most (structural) parts we used the [extrudr® BDP ø1.75mm Greentec PRO CARBON](https://www.amazon.de/extrudr%C2%AE-%C3%B81-75mm-0-8kg-Greentec-Carbon/dp/B07R6TDJ1L?pd_rd_w=HgGCa&content-id=amzn1.sym.995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_p=995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_r=T7D9C822Z4E1YM986XE0&pd_rd_wg=YbhJX&pd_rd_r=ada2d944-da36-4d1b-bc0a-382866a7fe6d&pd_rd_i=B07R6TDJ1L&psc=1&ref_=pd_bap_d_grid_rp_0_1_t) filament. It is specified as durable agains heat and also impact resistant due to the carbon infill. But you can use any other material which meets the above mentioned requirements. Please let us know, if you tested other materials postivly.
+### Structural Parts
+
+For most structural parts we used the [extrudr® BDP ø1.75mm Greentec PRO CARBON](https://www.amazon.de/extrudr%C2%AE-%C3%B81-75mm-0-8kg-Greentec-Carbon/dp/B07R6TDJ1L?pd_rd_w=HgGCa&content-id=amzn1.sym.995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_p=995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_r=T7D9C822Z4E1YM986XE0&pd_rd_wg=YbhJX&pd_rd_r=ada2d944-da36-4d1b-bc0a-382866a7fe6d&pd_rd_i=B07R6TDJ1L&psc=1&ref_=pd_bap_d_grid_rp_0_1_t) filament. It is specified as durable against heat and also impact resistant due to the carbon additive. Also it is nearly easy printable as PLA. Nevertheless you can use any other material which meets the above mentioned requirements. Please let us know, if you tested other materials positively. Following I will sum up some of my printing settings for exemplary structural parts. 
+
+#### Lower and Upper Corner Joints
+
+I put one upper and one lower corner joint each on the plater for one print.
+
+- Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
+- Layer height: 0.3
+- First layer height: 0.2
+- Perimeters: 6
+- Avoid crossing perimeters: yes
+- Fill density: 30%
+- Fill pattern: Gyroid
+
+#### Tripod Flange
+
+#### Ventilation Grid
+
+### Sealings
 
 For most sealings we used ...
 
