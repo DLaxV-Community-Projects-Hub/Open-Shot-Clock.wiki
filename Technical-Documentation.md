@@ -42,6 +42,10 @@ For the back plate we use solid PVC. It is water resistant, light but also durab
 
 ![functional overview display](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_display.svg)
 
+### PCB Display
+
+![PCB Display](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Display.svg)
+
 #### Micro Controller
 We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update th pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
 
@@ -70,6 +74,14 @@ For more information about YYNMOS-4 mosfet-modules check out this [documentation
 ### Functional Overview - Controller
 
 ![functional overview controller](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_controller.svg)
+
+### PCB Controller Upper
+
+![PCB Controller Upper](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Controller_Upper.svg)
+
+### PCB Controller Lower
+
+![PCB Controller Lower](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Controller_Lower.svg)
 
 #### Micro Controller
 We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
