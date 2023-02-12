@@ -47,7 +47,7 @@ For the back plate we use solid PVC. It is water resistant, light but also durab
 ![PCB Display](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Display.svg)
 
 #### Micro Controller
-We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update th pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
+We take a Heltec Lora 32 v2.1 433 mhz (ESP32 with  Lora Module) as the brain and wireless communicator. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update the pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
@@ -57,7 +57,7 @@ We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireles
 For regulating the fluctuating voltage  (11V ~ 13V) from the batterie to the 3.3V level of the Micro Controller and other components we use LM2596S DC-DC regulator-modules. For the LEDs and the Horn it is not necessary to regulate the voltage.
 
 #### TTL to RS485
-The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is much more stable and reliable as the wireless Lora connection. For the display the TTL to RS485 is mainly used to receive commands from the controller.
+The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is much more stable and reliable as the wireless Lora connection. In theory the maximal distance which is reliably covered is about 1200m. This is more than enough for our use case. Because we have so much buffer we do not daisy-chane the receivers like it is normally done in Modbus-networks, we connect them in star-formation. To send an receive messages via RS485 this module is connected via RX2/TX2 to the Lora 32 board. In the code it is integrated like a normal serial communication. For the display the TTL to RS485 is mainly used to receive commands from the controller.
 
 #### PCA9685
 The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We need the PWM signal for the mosfet driver.
@@ -88,7 +88,7 @@ For more information about YYNMOS-4 mosfet-modules check out this [documentation
 ![PCB Junction](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Junction.svg)
 
 #### Micro Controller
-We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
+We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
@@ -101,7 +101,7 @@ The TP4056 is for charging management for the lipo. The Lora 32 has it´s own ch
 The low-dropout regulator is regulating the fluctuating voltage from the lipo down to 3.3V for the input of the Lora 32.
 
 #### TTL to RS485
-The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is a much more stable and reliable as the wireless Lora connection. In the RS485 junction the TTL to RS485 modules are mainly used to send commands to the displays. We have three possible RS485 outputs so we can connect max 3 Displays via wire.
+The TTL to RS485 module is connected to the Lora 32 via serial. It offers a second way to communicate with the Open Shot Clock Controller. A wire connection with RS485 is much more stable and reliable as the wireless Lora connection. In theory the maximal distance which is reliably covered is about 1200m. This is more than enough for our use case. Because we have so much buffer we do not daisy-chane the receivers like it is normally done in Modbus-networks, we connect them in star-formation. To send an receive messages via RS485 this module is connected via RX2/TX2 to the Lora 32 board. In the code it is integrated like a normal serial communication. In the RS485 junction the TTL to RS485 modules are mainly used to send commands to the displays. We have three possible RS485 outputs so we can connect max 3 Displays via wire.
 
 #### Ethernet Sockets and Wires
 We use Ethernet sockets and wires because they are very suitable to transmit RS485 messages, easily available and there are many matching accessories like cable-pull-reliefs.
