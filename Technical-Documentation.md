@@ -114,6 +114,10 @@ As LEDs we use pre-manufactured single-color 12V 7-segment LED-modules. The only
 
 [10"-7-segment-LED-modules](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu)
 
+### Batteries
+
+to be filled
+
 ## 3D Printing
 
 The 3d printing files you can find in the documentation folder. We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. When using filament with carbon additives you should use a hardened steel nozzle with a proper diameter. I used a 0.6mm [Nozzle X](https://www.amazon.de/gp/product/B07WX479Z2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Genuine with no issues up to date. For slicing I used PrusaSlicer 2.5.0.
