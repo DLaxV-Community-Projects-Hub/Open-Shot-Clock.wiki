@@ -10,17 +10,17 @@ The Mark3 is the current design state. In the following documentation we try to 
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
 
 ### The Frame
-The Frame is build of aluminium extrusion profiles connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. In the future we plan to develop a  frame made of phenolic resin coated plywood as a design option to reduce building costs.
+The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. They are available in natural aluminium silver or black anodized. In the future we plan to develop a  frame made of phenolic resin coated plywood as an aditional design option to reduce building costs.
 
 #### Extrusion Profile
 ![extrusion profile](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
 
-The profiles are maximal durable and easy to machine.
+The profiles are maximal durable and easyly to machine.
 
 #### Corner Joints
 ![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
 
-The corner joints are 3d-printed. They are specially designed for the used aluminium extrusion profiles. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added. For printing the corner joints heat and impact resistant material recommended.
+The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other supplier than our local german supplier please make shure all measures like radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the balds, but we think, they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
 
 ### Plates
 
