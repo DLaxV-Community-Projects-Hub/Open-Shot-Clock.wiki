@@ -20,7 +20,7 @@ The profiles are maximal durable and easyly to machine.
 #### Corner Joints
 ![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
 
-The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other supplier than our local german supplier please make shure all measures like radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the balds, but we think, they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
+The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other supplier than our local german supplier please make shure all measures like radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the bolds, but we think they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
 
 ### Plates
 
