@@ -10,12 +10,12 @@ The Mark3 is the current design state. In the following documentation we try to 
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
 
 ### The Frame
-The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. They are available in natural aluminium silver or black anodized. In the future we plan to develop a  frame made of phenolic resin coated plywood as an aditional design option to reduce building costs.
+The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. In the future we plan to develop a  frame made of phenolic resin coated plywood as an aditional design option to reduce building costs.
 
 #### Extrusion Profile
 ![extrusion profile cross section view](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
 
-The profiles are maximally durable and easy to work with. They are 120 mm wide and 16 mm high.
+The [profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) are maximally durable and easy to work with. They are 120 mm wide, 16 mm high and available in natural aluminium silver or black anodized.
 
 #### Corner Joints
 ![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
