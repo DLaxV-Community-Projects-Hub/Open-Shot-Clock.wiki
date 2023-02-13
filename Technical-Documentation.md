@@ -10,7 +10,7 @@ The Mark3 is the current design state. In the following documentation we try to 
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.svg)
 
 ### The Frame
-The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. In the future we plan to develop a  frame made of phenolic resin coated plywood as an aditional design option to reduce building costs.
+The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. This grooves are used for mounting the front and back plate and the centre MDF plate where the electronics are mounted on.  In the future we plan to develop a  frame made of phenolic resin coated plywood as an additional design option to reduce material costs.
 
 #### Extrusion Profile
 ![extrusion profile cross section view](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
@@ -20,7 +20,7 @@ The [profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-g
 #### Corner Joints
 ![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
 
-The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other supplier than our local german supplier please make shure all measures like radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the bolds, but we think they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
+The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other suppliers than our local german supplier please make shure all measures like edge radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the bolds, but we think they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
 
 ### Plates
 
@@ -30,10 +30,10 @@ The corner joints are 3d-printed. They are specially designed for the aluminium 
 Due to good impact resistance and durability we use 4 mm thick transparent polycarbonate plates.
 
 #### Base Plate
-For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it.
+For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it. The black color makes a good contrast to the brightness of the LEDs.
 
 #### Back Plate
-For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine.
+For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine. The back plate holds the supply, horn and data sockets as well as the ON/OFF latching momentary switch. You also can add ventilation holes plus grids to maintain a cooling circulation if you want.
 
 
 ## Electronics
@@ -47,7 +47,7 @@ For the back plate we use solid PVC. It is water resistant, light but also durab
 ![PCB Display](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Display.svg)
 
 #### Micro Controller
-We take a Heltec Lora 32 v2.1 433 mhz (ESP32 with  Lora Module) as the brain and wireless communicator. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update the pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
+We take a Heltec Lora 32 v2.1 433 mhz (ESP32 with  Lora Module) as the brain and wireless communicator. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. In the current state of the software the Lora module is just listening for incoming massages containing the number to display and the brightness in which the display should do it. The Lora 32 also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update the pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
@@ -88,7 +88,7 @@ For more information about YYNMOS-4 mosfet-modules check out this [documentation
 ![PCB Junction](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Junction.svg)
 
 #### Micro Controller
-We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
+We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. In the current state of the software the Lora module is just sending massages containing the number to display and the brightness in which the display should do it. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
 
 [Heltec Lora 32 V2](https://heltec.org/project/wifi-lora-32/)
 
