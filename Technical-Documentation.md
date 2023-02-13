@@ -67,6 +67,14 @@ The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We
 #### Mosfet Modules
 We use 4 mosfet-modules of the type YYNMOS-4 with 4 channels each. So in sum we have 16 of the 12V-PWM channels available. 14 of them are used to drive the two 7-segment-LED-digits, one is used to drive the horn and one is actual free. It is reserved for driving a fan to maintain cooling the inside of the case (if this is proved necessary by testing).
 
+Details:
+- Input signal voltage: 3V ~ 20V
+- 4 Channels each
+- Input current: above 5mA
+- Output voltage: 5V ~ 36V (Current: within 5A, Max. current is 20A. When current is over 5A, please add heat sink).
+
+Because our horn is just in use for very short time frames we don´t need the heat sinks on the mosfets.
+
 For more information about YYNMOS-4 mosfet-modules check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
 
 
@@ -158,5 +166,48 @@ to be continued...
 
 ### Batteries
 
-to be filled soon 
+Batteries are a vital part of the shot clock setup. We found out that external batteries would be the best compromise. The displays can be designed thinner without reserving space for battery packs inside the case. It´s safer to use, charge and store them when they are external. If you wand or need you can have more than one set of batteries and just exchange nearly discharged batteries with charged ones during a game break to expand the time in service in a remote situation. It also makes the swap between batterie and power supply easy.
+
+Beside the advantages there are also disadvantages to be covered with solutions when placing the batteries outside of the case. External batteries need to be water proof or has to be protected against water damage, especially in outside use. So if the batterie is not protected against water by itself we recommend a water and fire resistant [bag like this](https://www.amazon.de/gp/product/B07Q3Q3SK7/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1).
+
+When choosing a batterie you have to consider that the batterie is 12V, how much capacity the batterie has which is directly resulting in the maximal time in service per single charge and the maximal power the batterie can deliver.
+
+For the calculation of time in service per single charge we calculated an average load of 0.8A at 12V for a 10"-two-digit Display. The load maximum we estimated is at about 8A due to the starting current of the 42W / 3.5A horns.
+
+We can recommend two 12v batteries:
+
+#### Fox Halo 96K POWER PACK
+
+![Fox Halo 96K POWER PACK](https://foxcdn.blob.core.windows.net/fox-media/9389/halo-power_96k_cu01.jpg)
+
+The [Fox Halo 96k Power Pack](https://www.foxint.com/home/product/fox-halo-96k-power-pack) is the heavy lifting batterie pack in our quiver. Its 26Ah capacity result into minimum 22h in service at an average load of 0.8A and 1/3 capacity safety factor. Although they are designed for outdoor use, it is not explicitly stated that the batteries are waterproof so we recommend the fire and water resistant bag already mentioned above. You can charge the batterie pack either with the original 15V wall charger or a USB-C PD charger. When you get one batterie pack for around 180€ it is a good deal for lots of capacity.
+
+Some more details:
+- Capacity: 307.2Wh / 26Ah @12V/96000mAh @3.2V 
+- Dimensions: 209mm x 157mm x 72mm
+- Weight: 3kg
+- DC Input: 12-24V/2A max
+- Cigarette Lighter Socket Output 1 & 2: 12V 13A max
+- USB-C Input: DC5V/3A 9V/3A 15V/3A 20V/2.25A
+- USB-C Output: DC5V/3A 9V/3A 12V/3A 15V/3A 20.3V/3A
+- USB Output1: DC3.6-6.5V/3A 6.5-9V/2A 9-12V/1.5A
+- USB Output2: DC5V/2.4A
+
+#### Total Cool
+
+![Total Cool 144](https://totalcool.co.uk/TC/wp-content/uploads/Totalpower-144-Klarna.png)
+
+The [Total Cool 144](https://totalcool.co.uk/shop/power-sources/totalpower-144/) is smaller and easy to handle, nevertheless it has 144Wh capacity and a waterproof case which makes. This leads to a minimum time in service of about 13h at an average load of 0.8A and 1/3 capacity safety factor. You can charge the batterie pack with the original 15V wall charger in about 4h. When you get it for around 130€ each it is a good deal. All in all the price is higher per Ah but it is also more practical. 
+
+Some more details:
+- Capacity: 144Wh / 16Ah @12V/38000mAh @3.7V
+- 12V Steckdose Ausgang: 12V 15A max
+- Dimensions: 175mm x 105mm x 42mm
+- Weight: 0.85kg
+- Cigarette Lighter Socket Output: 12V 15A max
+- USB Outputs: 5 V 2.4 A 5 V/1 A 5 V/2.1 A
+- DC Input: 15V
+
+You don´t need a waterproof bag for this batterie, but it´s recommended to place the batter not directly on the ground, when it is raining. Better mount it over ground highed and face the sockets faced to the ground.
+
 
