@@ -139,7 +139,7 @@ For most structural parts we used the [extrudr® BDP ø1.75mm Greentec PRO CARBO
 
 We had the luck to get free samples of Nylon SLS printed corner joints by [PCBWay](https://www.pcbway.com/). I´m not lying, they are totally perfect and a way more stable. When money is no issue for you, you should give them a try. But I recommend to be very sure about the design of the corner jigs fit perfect to your aluminium profiles otherwise you could waste a lots of money when you have two order them more than ones.
 
-![SLS Nylon Corner Joints](https://devdrik.de/wp-content/uploads/2022/11/IMG20221120162716-1536x2048.jpg)
+<img src="https://devdrik.de/wp-content/uploads/2022/11/IMG20221120162716-1536x2048.jpg" width=40% height=40%>
 
 Nevertheless you can use any other material for 3d printing which meets the above mentioned requirements. Please let us know, if you tested other materials positively. Following I will sum up some of my printing settings for exemplary structural parts. 
 
