@@ -77,6 +77,13 @@ Because our horn is just in use for very short time frames we don´t need the he
 
 For more information about YYNMOS-4 mosfet-modules check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
 
+### Sockets, Plugs and Cables
+
+to be filled soon...
+
+### Horn
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/horn.jpg" width=70% height=70%>
 
 
 ### Functional Overview - Controller
@@ -406,4 +413,8 @@ Some more details:
 You don´t need a waterproof bag for this batterie, but it´s recommended to place the batter not directly on the ground, when it is raining. Better mount it over ground highed and face the sockets faced to the ground.
 
 ### Tripod
+
+
+
+
 
