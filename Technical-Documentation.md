@@ -250,13 +250,35 @@ Print Plate: Textured Metal
   - Bed Other layers: 60 °C
 
 
-#### Controller Case
+### Controller Case
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Controller_Case.png" width=100% height=100%>
 
+Print Plate: Textured Metal
 
+- Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
 
+- Layers and perimeters
+  - Layer height: 0.3
+  - First layer height: 0.2
+  - Perimeters: 2
+  - Solid layers: Top 4 / Bottom 4
+  - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
 
-### Sealings
+- Infill
+  - Fill density: 40%
+  - Fill pattern: Gyroid
+
+- Advanced
+  - Elephant foot compensation: 0.3
+
+- Filament Settings
+  - Nozzle First layer: 225 °C
+  - Nozzle Other layers: 225 °C
+  - Bed First layer:60 °C
+  - Bed Other layers: 60 °C
+
+### Sealings Corner Joint
 
 For most sealings we used ...
 
