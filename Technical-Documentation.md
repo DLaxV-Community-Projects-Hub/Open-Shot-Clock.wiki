@@ -280,6 +280,8 @@ Print Plate: Textured Metal
 
 ### Sealings Corner Joint
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_sealings_corner_joints.jpg" width=100% height=100%>
+
 For most sealings we used the TPU [Flex 45 Sample 50g](https://die-3d-druckerei.de/produkt/flex-45-sample-50g) filament by TND3D. Buying a whole spool would be by far to much, even the sample is sufficient for more sealings than you need for two sets of displays. This TPU filament is shore 45D which is equivalent to round aboud 94A. It is pretty hard, maybe too hard but on the other hand this filament is relative easy to print.
 
 <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Sealings_Corner_Joints.png" width=100% height=100%>
