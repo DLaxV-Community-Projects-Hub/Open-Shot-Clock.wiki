@@ -184,6 +184,37 @@ Print Plate: Textured Metal
 
 #### Tripod Flange
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_flange.jpg" width=70% height=70%>
+
+I put only one flange on the plater for one print and printed the inner part of the flange separately. To avoid scratches while assembling the part I orientated the seams to the back of the part. A wind shield should not be necessary.
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Flange.png" width=100% height=100%>
+
+Print Plate: Textured Metal
+
+- Printer settings: 0.4mm QUALITY @0.6  nozzle MK3 (modified)
+
+- Layers and perimeters
+  - Layer height: 0.4
+  - First layer height: 0.2
+  - Perimeters: 4
+  - Solid layers: Top 4 / Bottom 4
+  - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
+  - Avoid crossing perimeters: yes
+  - Seam position: Rear
+
+- Infill
+  - Fill density: 40%
+  - Fill pattern: Gyroid
+
+- Advanced
+  - Elephant foot compensation: 0.4
+
+- Filament Settings
+  - Nozzle First layer: 225 °C
+  - Nozzle Other layers: 225 °C
+  - Bed First layer:60 °C
+  - Bed Other layers: 60 °C
 
 
 #### Ventilation Grid
