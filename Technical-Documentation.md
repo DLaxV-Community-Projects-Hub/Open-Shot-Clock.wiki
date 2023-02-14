@@ -65,7 +65,7 @@ The PCA9685 is connected with the controller over I2C and has 16 PWM outputs. We
 [Technical Documentation by Adafruit](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all)
 
 #### Mosfet Modules
-We use 4 mosfet-modules of the type YYNMOS-4 with 4 channels each. So in sum we have 16 of the 12V-PWM channels available. 14 of them are used to drive the two 7-segment-LED-digits, one is used to drive the horn and one is actual free. It is reserved for driving a fan to maintain cooling the inside of the case (if this is proved necessary by testing).
+We use 4 mosfet-modules of the type YYNMOS-4 with 4 channels each. So in sum we have 16 of the 12V-PWM channels available. 14 of them are used to drive the two 7-segment-LED-digits, one is used to drive the horn and one is actual free. It is reserved for driving a fan to maintain cooling the inside of the case (if this is proved necessary by testing). You can choose how you want to connect the loads like the LED-modules or the horn to the Driver. You can use the terminals on the mosfet-modules to connect them, this is recommended e.g. for the horn, but you can also use the sockets on the bottom of display-pcb e.g. for the LED-modules. The inputs are connected to 16 PCA9685 channels.
 
 Details:
 - Input signal voltage: 3V ~ 20V
