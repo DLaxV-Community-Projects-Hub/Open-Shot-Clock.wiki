@@ -154,12 +154,12 @@ Print Plate: Textured Metal
 - Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
 
 - Layers and perimeters
-> - Layer height: 0.3
-> - First layer height: 0.2
-> - Perimeters: 6
-> - Solid layers: Top 4 / Bottom 4
-> - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
-> - Avoid crossing perimeters: yes
+> Layer height: 0.3
+> First layer height: 0.2
+> Perimeters: 6
+> Solid layers: Top 4 / Bottom 4
+> Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
+> Avoid crossing perimeters: yes
 
 - Infill
 > - Fill density: 30%
