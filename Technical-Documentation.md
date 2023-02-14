@@ -178,7 +178,7 @@ We can recommend two 12v batteries:
 
 #### Fox Halo 96K POWER PACK
 
-![Fox Halo 96K POWER PACK](https://foxcdn.blob.core.windows.net/fox-media/9389/halo-power_96k_cu01.jpg)
+<img src="https://foxcdn.blob.core.windows.net/fox-media/9389/halo-power_96k_cu01.jpg" width=60% height=60%>
 
 The [Fox Halo 96k Power Pack](https://www.foxint.com/home/product/fox-halo-96k-power-pack) is the heavy lifting batterie pack in our quiver. Its 26Ah capacity result into minimum 22h in service at an average load of 0.8A and 1/3 capacity safety factor. Although they are designed for outdoor use, it is not explicitly stated that the batteries are waterproof so we recommend the fire and water resistant bag already mentioned above. You can charge the batterie pack either with the original 15V wall charger or a USB-C PD charger. When you get one batterie pack for around 180€ it is a good deal for lots of capacity.
 
@@ -195,7 +195,7 @@ Some more details:
 
 #### Total Cool
 
-![Total Cool 144](https://totalcool.co.uk/TC/wp-content/uploads/Totalpower-144-Klarna.png)
+<img src="https://totalcool.co.uk/TC/wp-content/uploads/Totalpower-144-Klarna.png" width=60% height=60%>
 
 The [Total Cool 144](https://totalcool.co.uk/shop/power-sources/totalpower-144/) is smaller and easy to handle, nevertheless it has 144Wh capacity and a waterproof case which makes. This leads to a minimum time in service of about 13h at an average load of 0.8A and 1/3 capacity safety factor. You can charge the batterie pack with the original 15V wall charger in about 4h. When you get it for around 130€ each it is a good deal. All in all the price is higher per Ah but it is also more practical. 
 
