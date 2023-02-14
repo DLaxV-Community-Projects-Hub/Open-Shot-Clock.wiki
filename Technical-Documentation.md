@@ -147,7 +147,7 @@ Nevertheless you can use any other material for 3d printing which meets the abov
 
 I put one upper and one lower corner joint each on the plater for one print. Due to the geometry of the parts they tend to warp during print so I´ve added the pretty big wind shield. 
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=40% height=40%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
