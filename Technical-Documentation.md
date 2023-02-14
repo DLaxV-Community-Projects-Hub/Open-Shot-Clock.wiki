@@ -213,7 +213,7 @@ Print Plate: Textured Metal
 - Filament Settings
   - Nozzle First layer: 225 °C
   - Nozzle Other layers: 225 °C
-  - Bed First layer:60 °C
+  - Bed First layer: 60 °C
   - Bed Other layers: 60 °C
 
 
@@ -275,14 +275,48 @@ Print Plate: Textured Metal
 - Filament Settings
   - Nozzle First layer: 225 °C
   - Nozzle Other layers: 225 °C
-  - Bed First layer:60 °C
+  - Bed First layer: 60 °C
   - Bed Other layers: 60 °C
 
 ### Sealings Corner Joint
 
-For most sealings we used ...
+For most sealings we used the TPU [Flex 45 Sample 50g](https://die-3d-druckerei.de/produkt/flex-45-sample-50g) filament by TND3D. Buying a whole spool would be by far to much, even the sample is sufficient for more sealings than you need for two sets of displays. This TPU filament is shore 45D which is equivalent to round aboud 94A. It is pretty hard, maybe too hard but on the other hand this filament is relative easy to print.
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Sealings_Corner_Joints.png" width=100% height=100%>
 
+Print Plate: Smooth Metal
+
+- Printer settings: 0.2mm QUALITY @0.6  nozzle MK3 (modified)
+- Filament: Generic FLEX (modified)
+
+- Layers and perimeters
+  - Layer height: 0.2
+  - First layer height: 0.2
+  - Perimeters: 2
+  - Solid layers: Top 0 / Bottom 0
+
+- Infill
+  - Fill density: 0%
+
+- Skirt and brim
+  - Loops (minimum): 0
+
+- Speed
+  - Perimeters: 20 mm/s
+  - Small perimeters: 20 mm/s
+  - External perimeters: 20 mm/s
+  - Support material: 20 mm/s
+  - Gap fill: 20 mm/s
+  - First layer speed: 20 mm/s
+
+- Advanced
+  - Elephant foot compensation: 0.4
+
+- Filament Settings
+  - Nozzle First layer: 245 °C
+  - Nozzle Other layers: 240 °C
+  - Bed First layer: 70 °C
+  - Bed Other layers: 60 °C
 
 
 ## Accessories
