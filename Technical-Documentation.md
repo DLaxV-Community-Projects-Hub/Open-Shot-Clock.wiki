@@ -131,7 +131,7 @@ At all LED-modules delivered the colors for ground and 12V where interchanged, b
 
 ## 3D Printing
 
-The 3d printing files you can find in the documentation folder. We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. When using filament with carbon additives you should use a hardened steel nozzle with a proper diameter. I used a 0.6mm [Nozzle X](https://www.amazon.de/gp/product/B07WX479Z2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Genuine with no issues up to date. For slicing I used PrusaSlicer 2.5.0.
+The 3d printing files you can find in the documentation folder. We used different printers for prototyping parts eg. Prusa i3 MK3S, Prusa Mini. When using filament with carbon additives you should use a hardened steel nozzle with a proper diameter. I used a 0.6mm [Nozzle X](https://www.amazon.de/gp/product/B07WX479Z2/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1) by Genuine with no issues up to date. For slicing I used PrusaSlicer 2.5.0. Please be aware that you have to find your one matching settings for printing with your own printer. The following advice shall just be seen as guidelines and might differ from your settings.
 
 ### Structural Parts
 
@@ -182,11 +182,17 @@ Print Plate: Textured Metal
   - Bed First layer: 70 °C
   - Bed Other layers: 60 °C
 
-
-
 #### Tripod Flange
 
+
+
 #### Ventilation Grid
+
+
+
+#### Controller Case
+
+
 
 ### Sealings
 
