@@ -77,6 +77,19 @@ Because our horn is just in use for very short time frames we don´t need the he
 
 For more information about YYNMOS-4 mosfet-modules check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
 
+### LEDs
+
+<img src="https://ae01.alicdn.com/kf/H7a00392f404e4280b536b4d8a7e250c4s/4-Teile-los-10-Zoll-7-Segment-Digital-Display-LED-Modul-Gr-e-150-260mm-f.jpg_Q90.jpg_.webp" width=60% height=60%>
+
+As LEDs we use pre-manufactured single-color 12V [10" 7-segment LED-modules from Aliexpress](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu). We have tested several LED options for 5, 12 and 24V like WS2812B/WS2815-stripes, SK6812-striepes, SMD-5054-LED-stripes, P5 Full Color LED-Modul Matrix and the pre-mmanufactred 7-segment LED-modules. The  LED-modules from Aliexpress won the comparison. They are bright but also highly efficient and also very durable/resistible. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best compromise between cost, brightness/visibility, handling and consumption. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright than the white and the red ones, but eventually they could work too, but they are not recommended by us because we don´t really know. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us. The white LED-modules are 13W max consumption for a two digit display resulting in 1.1A current. This mean displaying a '88' in full brightness. For the average consumption we calcualte with a factor of 0.6 resualting in a consumption of 7.8W or 0.66A at around 12V.
+
+You could also choose bigger modules, but be aware you have to handle the higher consumption (electronics capability and battery discharge) and the cases need to be redesigned. This would result in a cost increase.
+
+#### Attention!!
+
+At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test the polarity with the help of a 12v supply, just try both options
+
+
 ### Sockets, Plugs and Cables
 
 to be filled soon...
@@ -121,20 +134,6 @@ The TTL to RS485 module is connected to the Lora 32 via serial. It offers a seco
 
 #### Ethernet Sockets and Wires
 We use Ethernet sockets and wires because they are very suitable to transmit RS485 messages, easily available and there are many matching accessories like cable-pull-reliefs.
-
-
-
-### LEDs
-
-<img src="https://ae01.alicdn.com/kf/H7a00392f404e4280b536b4d8a7e250c4s/4-Teile-los-10-Zoll-7-Segment-Digital-Display-LED-Modul-Gr-e-150-260mm-f.jpg_Q90.jpg_.webp" width=60% height=60%>
-
-As LEDs we use pre-manufactured single-color 12V [10" 7-segment LED-modules from Aliexpress](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu). We have tested several LED options for 5, 12 and 24V like WS2812B/WS2815-stripes, SK6812-striepes, SMD-5054-LED-stripes, P5 Full Color LED-Modul Matrix and the pre-mmanufactred 7-segment LED-modules. The  LED-modules from Aliexpress won the comparison. They are bright but also highly efficient and also very durable/resistible. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best compromise between cost, brightness/visibility, handling and consumption. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright than the white and the red ones, but eventually they could work too, but they are not recommended by us because we don´t really know. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us. The white LED-modules are 13W max consumption for a two digit display resulting in 1.1A current. This mean displaying a '88' in full brightness. For the average consumption we calcualte with a factor of 0.6 resualting in a consumption of 7.8W or 0.66A at around 12V.
-
-You could also choose bigger modules, but be aware you have to handle the higher consumption (electronics capability and battery discharge) and the cases need to be redesigned. This would result in a cost increase.
-
-#### Attention!!
-
-At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test the polarity with the help of a 12v supply, just try both options
 
 
 ## 3D Printing
