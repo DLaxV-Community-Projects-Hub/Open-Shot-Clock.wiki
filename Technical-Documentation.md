@@ -197,7 +197,7 @@ Some more details:
 
 <img src="https://totalcool.co.uk/TC/wp-content/uploads/Totalpower-144-Klarna.png" width=60% height=60%>
 
-The [Total Cool 144](https://totalcool.co.uk/shop/power-sources/totalpower-144/) is smaller and easy to handle, nevertheless it has 144Wh capacity and a waterproof case which makes. This leads to a minimum time in service of about 13h at an average load of 0.8A and 1/3 capacity safety factor. You can charge the batterie pack with the original 15V wall charger in about 4h. When you get it for around 130€ each it is a good deal. All in all the price is higher per Ah but it is also more practical. 
+The [Total Cool 144](https://totalcool.co.uk/shop/power-sources/totalpower-144/) is smaller and easy to handle, nevertheless it has 144Wh capacity and a waterproof case which makes it pretty suitable for our use case. The 144Wh bring in power for a minimum time in service of about 13h at an average load of 0.8A and 1/3 capacity safety factor. You can charge the batterie pack with the original 15V wall charger in about 4h. When you get it for around 130€ each it is a good deal. All in all the price is higher per Ah than for the Fox Halo 96k, but it is also more practical. 
 
 Some more details:
 - Capacity: 144Wh / 16Ah @12V/38000mAh @3.7V
