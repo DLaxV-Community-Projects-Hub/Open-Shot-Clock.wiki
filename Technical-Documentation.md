@@ -162,23 +162,23 @@ Print Plate: Textured Metal
   - Avoid crossing perimeters: yes
 
 - Infill
-> - Fill density: 30%
-> - Fill pattern: Gyroid
+  - Fill density: 30%
+  - Fill pattern: Gyroid
 
 - Skirts and brim
-> - Loops (minimum): 1
-> - Distance from brim/object: 2 mm
-> - Skirt height: 100 layers
-> - Draft shield: enabled
+  - Loops (minimum): 1
+  - Distance from brim/object: 2 mm
+  - Skirt height: 100 layers
+  - Draft shield: enabled
 
 - Advanced
-> - Elephant foot compensation: 0.2
+  - Elephant foot compensation: 0.2
 
 - Filament Settings
-> - Nozzle First layer: 235 °C
-> - Nozzle Other layers: 230 °C
-> - Bed First layer: 70 °C
-> - Bed Other layers: 60 °C
+  - Nozzle First layer: 235 °C
+  - Nozzle Other layers: 230 °C
+  - Bed First layer: 70 °C
+  - Bed Other layers: 60 °C
 
 #### Tripod Flange
 
