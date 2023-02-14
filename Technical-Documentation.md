@@ -219,9 +219,40 @@ Print Plate: Textured Metal
 
 #### Ventilation Grid
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_ventilation_grid.jpg" width=70% height=70%>
+
+If you want you can print more than one grid in one go. 
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
+
+Print Plate: Textured Metal
+
+- Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
+
+- Layers and perimeters
+  - Layer height: 0.3
+  - First layer height: 0.2
+  - Perimeters: 2
+  - Solid layers: Top 5 / Bottom 5
+  - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
+
+- Infill
+  - Fill density: 100%
+  - Fill pattern: Rectilinear
+
+- Advanced
+  - Elephant foot compensation: 0.2
+
+- Filament Settings
+  - Nozzle First layer: 225 °C
+  - Nozzle Other layers: 225 °C
+  - Bed First layer: 60 °C
+  - Bed Other layers: 60 °C
 
 
 #### Controller Case
+
+
 
 
 
@@ -229,9 +260,7 @@ Print Plate: Textured Metal
 
 For most sealings we used ...
 
-Following you can find some examples of settings we used to print prototype parts:
 
-to be continued...
 
 
 ## Accessories
@@ -282,4 +311,5 @@ Some more details:
 
 You don´t need a waterproof bag for this batterie, but it´s recommended to place the batter not directly on the ground, when it is raining. Better mount it over ground highed and face the sockets faced to the ground.
 
+### Tripod
 
