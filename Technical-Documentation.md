@@ -154,6 +154,7 @@ I put one upper and one lower corner joint each on the plater for one print. Due
 Print Plate: Textured Metal
 
 - Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
+- Filament: Extrudr GreenTEC Pro Carbon
 
 - Layers and perimeters
   - Layer height: 0.3
@@ -193,6 +194,7 @@ I put only one flange on the plater for one print and printed the inner part of 
 Print Plate: Textured Metal
 
 - Printer settings: 0.4mm QUALITY @0.6  nozzle MK3 (modified)
+- Filament: Extrudr GreenTEC Pro Carbon
 
 - Layers and perimeters
   - Layer height: 0.4
@@ -228,6 +230,7 @@ If you want you can print more than one grid in one go.
 Print Plate: Textured Metal
 
 - Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
+- Filament: Extrudr GreenTEC Pro Carbon
 
 - Layers and perimeters
   - Layer height: 0.3
@@ -249,8 +252,41 @@ Print Plate: Textured Metal
   - Bed First layer: 60 °C
   - Bed Other layers: 60 °C
 
+#### Type and Socket Plates
 
-### Controller Case
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Type_Socket_Plate.png" width=70% height=70%>
+
+I put one Type Plate and one Socket Plate on one Plater. Be aware that the Type Plate is not the same for both, it differs in the No. of the Shot Clock. 
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
+
+Print Plate: Textured Metal
+
+- Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
+- Filament: Extrudr GreenTEC Pro Carbon
+
+- Layers and perimeters
+  - Layer height: 0.3
+  - First layer height: 0.2
+  - Perimeters: 2
+  - Solid layers: Top 5 / Bottom 5
+  - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
+
+- Infill
+  - Fill density: 100%
+  - Fill pattern: Rectilinear
+
+- Advanced
+  - Elephant foot compensation: 0.4
+
+- Filament Settings
+  - Nozzle First layer: 225 °C
+  - Nozzle Other layers: 225 °C
+  - Bed First layer: 60 °C
+  - Bed Other layers: 60 °C
+
+
+### Controller Shells
 
 <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Controller_Case.png" width=100% height=100%>
 
