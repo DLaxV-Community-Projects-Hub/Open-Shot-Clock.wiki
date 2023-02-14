@@ -137,23 +137,48 @@ The 3d printing files you can find in the documentation folder. We used differen
 
 For most structural parts we used the [extrudr® BDP ø1.75mm Greentec PRO CARBON](https://www.amazon.de/extrudr%C2%AE-%C3%B81-75mm-0-8kg-Greentec-Carbon/dp/B07R6TDJ1L?pd_rd_w=HgGCa&content-id=amzn1.sym.995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_p=995b3ade-87fd-4685-9950-c7995e7b483c&pf_rd_r=T7D9C822Z4E1YM986XE0&pd_rd_wg=YbhJX&pd_rd_r=ada2d944-da36-4d1b-bc0a-382866a7fe6d&pd_rd_i=B07R6TDJ1L&psc=1&ref_=pd_bap_d_grid_rp_0_1_t) filament. It is specified as durable against heat and also impact resistant due to the carbon additive. Also it is nearly easy printable as PLA. I like its mate finish which fits perfectly to our design and the haptic is great.
 
-We had the luck to get free samples of Nylon SLS printed corner joints by [PCBWay](https://www.pcbway.com/). I´m not lying, they are totally perfect as you can see in the picture below. Due to its much better layer adhesnion they SLS printed parts are a way more impact resistant than the FDM printed parts. When money is no issue for you, you should give them a try. But I recommend to be very sure about the design of the corner jigs fit perfect to your aluminium profiles otherwise you could waste a lot of money when you have two order them more than ones.
+We had the luck to get free samples of Nylon SLS printed corner joints by [PCBWay](https://www.pcbway.com/). I´m not lying, they are totally perfect as you can see in the picture below. Due to its much better layer adhension the SLS printed parts are a way more impact resistant than the FDM printed ones. When money is no issue for you, you should give them a try. But I recommend to be very sure about the design of the corner jigs fit perfect to your aluminium profiles otherwise you could waste a lot of money when you have two order them more than ones because they are not cheap.
 
 <img src="https://devdrik.de/wp-content/uploads/2022/11/IMG20221120162716-1536x2048.jpg" width=40% height=40%>
 
-Nevertheless you can use any other material for 3d printing which meets the above mentioned requirements. Please let us know, if you tested other materials positively. Following I will sum up some of my printing settings for exemplary structural parts. 
+Nevertheless you can use any other material for 3d printing which meets the above mentioned requirements. Please let us know, if you tested other materials positively. Following I will sum up some of my print settings for exemplary structural parts. 
 
 #### Lower and Upper Corner Joints
 
-I put one upper and one lower corner joint each on the plater for one print.
+I put one upper and one lower corner joint each on the plater for one print. Due to the geometry of the parts they tend to warp during print so I´ve added the pretty big wind shield. 
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=40% height=40%>
+
+Print Plate: Textured Metal
 
 - Printer settings: 0.3mm QUALITY @0.6  nozzle MK3 (modified)
-- Layer height: 0.3
-- First layer height: 0.2
-- Perimeters: 6
-- Avoid crossing perimeters: yes
-- Fill density: 30%
-- Fill pattern: Gyroid
+
+- Layers and perimeters
+> - Layer height: 0.3
+> - First layer height: 0.2
+> - Perimeters: 6
+> - Solid layers: Top 4 / Bottom 4
+> - Minimum shell sickness: Top 0.9 mm / Bottom 0.6 mm
+> - Avoid crossing perimeters: yes
+
+- Infill
+> - Fill density: 30%
+> - Fill pattern: Gyroid
+
+- Skirts and brim
+> - Loops (minimum): 1
+> - Distance from brim/object: 2 mm
+> - Skirt height: 100 layers
+> - Draft shield: enabled
+
+- Advanced
+> - Elephant foot compensation: 0.2
+
+- Filament Settings
+> - Nozzle First layer: 235 °C
+> - Nozzle Other layers: 230 °C
+> - Bed First layer: 70 °C
+> - Bed Other layers: 60 °C
 
 #### Tripod Flange
 
