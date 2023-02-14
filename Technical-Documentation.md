@@ -103,7 +103,7 @@ We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireles
 [Hardware Updates Log (pinouts and schematics](https://docs.heltec.org/en/node/esp32/dev-board/hardware_update_log.html#wifi-lora-32-hardware-update-logs)
 
 #### TP4056
-The TP4056 is for charging management for the lipo. The Lora 32 has it´s own charger, but it was not possible to find a good solution to enable charging but switching off the Lora 32, so we chose the tp4056 for this job.
+The TP4056 is for charging management for the lipo. The Lora 32 has it´s own charger, but up to now it was not possible for us to find a good solution to enable charging by the onboard charger but switching off the Lora 32, so we chose the tp4056 for this job and added a switch.
 
 #### LDO SOT23-5
 The low-dropout regulator is regulating the fluctuating voltage from the lipo down to 3.3V for the input of the Lora 32.
