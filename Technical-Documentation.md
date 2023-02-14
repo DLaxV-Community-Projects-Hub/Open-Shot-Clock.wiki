@@ -145,6 +145,9 @@ Nevertheless you can use any other material for 3d printing which meets the abov
 
 #### Lower and Upper Corner Joints
 
+<img src="height=100%>
+https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_corner_joint.jpg" width=100% 
+
 I put one upper and one lower corner joint each on the plater for one print. Due to the geometry of the parts they tend to warp during print so I´ve added the pretty big wind shield. 
 
 <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=100% height=100%>
@@ -179,6 +182,8 @@ Print Plate: Textured Metal
   - Nozzle Other layers: 230 °C
   - Bed First layer: 70 °C
   - Bed Other layers: 60 °C
+
+
 
 #### Tripod Flange
 
