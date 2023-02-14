@@ -83,8 +83,9 @@ to be filled soon...
 
 ### Horn
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/horn.jpg" width=70% height=70%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/horn.jpg" width=40% height=40%>
 
+to be filled soon...
 
 ### Functional Overview - Controller
 
