@@ -90,12 +90,28 @@ You could also choose bigger modules, but be aware you have to handle the higher
 At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test the polarity with the help of a 12v supply, just try both options
 
 ### Momentary Latching Switch
+
 <img src="https://m.media-amazon.com/images/I/51TzHRcAG1L._AC_SL1000_.jpg" width=40% height=40%> <img src="https://m.media-amazon.com/images/I/51ZuHIDKgML._AC_SL1000_.jpg" width=40% height=40%>
 
+The momentary latching switch is a good choice because the switch is sufficiently protected against impact damage. We also tested switches which were far more outside of the case. They got damaged after some time. It is also nice that it indicates the display is turned on or off by the integrated light. So when an issue occurs it helps you to find out where the problem might come from, is it inside or outside the display. The momentary latching switch comes with its own socket with preassembled colored cables. This is convenient, you can connect it easily to the display-pcb terminals (don´t forget the terminal ferrules) or you might want to choose an installation between the DC input socket and the display-pcb, as you like. Attention. If you want to gain more space for the installation you could also use the blade sockets for the installation without using the preassembled socket. 
+
+#### Attention!!
+
+It is possible to plug the socket onto the switch in a reversed orientation. You have to avoid this!! See the manual in the documentation folder for more information.
 
 ### Sockets, Plugs and Cables
 
-to be filled soon...
+#### Sockets
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varitec_Real_CF.JPG" width=40% height=40%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varitec_Real_CM.JPG" width=40% height=40%>
+
+As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varitec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+
+#### Plugs
+
+
+#### Cables
+
 
 ### Horn
 
