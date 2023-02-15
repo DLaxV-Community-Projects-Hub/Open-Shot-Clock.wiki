@@ -123,13 +123,16 @@ You can also use other combinations of sockets and plugs as well e.g. an suitabl
 
 <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Seetronic_SE8FDYH-16.JPG" width=40% height=40%>
 
-For the RJ45 cable bushing are several options possible e.g. [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html), [Seetronic SE8FD05](http://www.seetronic.com/productsd-tid-30-pid-565.html) or . You have to see which one is available for you and than you have to check that the dimensions of the through hole of the back plate and the mounting hole spazings are correct. It is recommended to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable. The Seetronic SE8FDYH-16 for example comes with this feature.
+For the RJ45 cable bushing are several options available, some you can find listed below with the matching retrofit cable carriers. The cable carriers make the connection waterproof and protects the plug against ripping out and damage the plug.  You have to see which one of them suits your needs best and is also available for you. Most options are designed matching the D-Type dimensions which we integrated to our design. If you choose one which is not D-Type than you have to adjust the design of the socket plate. It is required to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable for outdoor use. 
 
-* Seetronic SE8FDYH-16 (old) | SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
-* Seetronic SE8FDYH-61-B-NS (update) | SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
-* Seetronic SE8FD05 (silver/one-handed) | SE8MC-05-NEW (silver/one-handed) 
+* [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html) (old) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
+* [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
+*** [Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC) **
 * NE8FDP-R (silver) | NE8MX (silver)
 * NE8FDP-R-B (black) | NE8MX-B (black)
+
+You can also find lots of D-Type ethernet sockets and other types on Aliexpress. They are likely less expensive but you have to be sure they meet all requirements. Additionally it´s recommended to use cable carriers which you can assemble without cutting off the RJ45 plug. I mention this because it happend to us that we bought the wrong ones and than we needed the special tooling to assemble the plug back to the cable.
+
 
 ### Horn
 
