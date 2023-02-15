@@ -121,12 +121,10 @@ You can also use other combinations of sockets and plugs as well e.g. an suitabl
 
 #### RJ45 Sockets and Data Cables
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Seetronic_SE8FDYH-16.JPG" width=40% height=40%>
-
 For the RJ45 cable bushing are several options available, some you can find listed below with the matching retrofit cable carriers. The cable carriers make the connection waterproof and protects the plug against ripping out and damage the plug.  You have to see which one of them suits your needs best and is also available for you. Most options are designed matching the D-Type dimensions which we integrated to our design. If you choose one which is not D-Type than you have to adjust the design of the socket plate. It is required to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable for outdoor use. 
 
 
-<img src="http://www.seetronic.com/upload/2022083111134664.jpg" width=20% height=20%>
+<img src="http://www.seetronic.com/upload/2022083111134664.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111072239.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111065482.jpg" width=30% height=30%> 
 
 * [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html) (old) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
 * [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
