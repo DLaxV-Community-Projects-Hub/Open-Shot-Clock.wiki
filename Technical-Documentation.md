@@ -103,7 +103,7 @@ It is possible to plug the socket onto the switch in a reversed orientation. You
 
 #### DC Sockets
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=30% height=30%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=30% height=30%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=30% height=30%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=30% height=30%>
 
 As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varytec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
 
