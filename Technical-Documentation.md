@@ -103,11 +103,20 @@ It is possible to plug the socket onto the switch in a reversed orientation. You
 
 #### Sockets
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varitec_Real_CF.JPG" width=40% height=40%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varitec_Real_CM.JPG" width=40% height=40%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=40% height=40%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=40% height=40%>
 
-As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varitec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varytec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+
+Attention!! Never ever connect mains power to the display directly!!
+
+You can also use other combinations of sockets and plugs as well e.g. an suitable XLR product series. They are made especially for DC systems.
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Seetronic_SE8FDYH-16.JPG" width=40% height=40%>
+
+For the RJ45 cable bushing are several options possible e.g. [Seetronic SE8FDYH-16](https://www.thomann.de/de/seetronic_se8fdyh_16.htm). You have to see which one is available for you and than you have to check that the dimensions of the through hole of the back plate and the mounting hole spazings are correct. It is recommended to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable. The Seetronic SE8FDYH-16 for example comes with this feature.
 
 #### Plugs
+
 
 
 #### Cables
