@@ -89,8 +89,9 @@ You could also choose bigger modules, but be aware you have to handle the higher
 
 At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test the polarity with the help of a 12v supply, just try both options
 
-### Latching Switch
- to be filled soon...
+### Momentary Latching Switch
+<img src="https://m.media-amazon.com/images/I/51TzHRcAG1L._AC_SL1000_.jpg" width=40% height=40%> <img src="https://m.media-amazon.com/images/I/51ZuHIDKgML._AC_SL1000_.jpg" width=40% height=40%>
+
 
 ### Sockets, Plugs and Cables
 
@@ -109,7 +110,7 @@ Details:
 - Power consumption: 42W - 3.5A
 - Frequency range: 350Hz - low tone
 
-We assume there will be a starting current higher than the normal current. We haven´t measured it yet but we think it could be around 2 or 3 times higher. This would result in a current of around 10A for a very short time period. The mosfets and the batteries we recommend should handle this pretty well. Also the latching switch have to be capable to handle the current. It is stated with 5A max, but due to the very short time frame the higher current occur it should also resist it. Up to now we hadn´t any issue with it.
+We assume there will be a starting current higher than the normal current. We haven´t measured it yet but we think it could be around 2 or 3 times higher. This would result in a current of around 10A for a very short time period. The mosfets and the batteries we recommend should handle this pretty well. Also the momentary latching switch have to be capable to handle the current. It is stated with 5A max, but due to the very short time frame the higher current occur it should also resist it. Up to now we hadn´t any issue with it.
 
 ### Functional Overview - Controller
 
