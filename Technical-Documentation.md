@@ -33,7 +33,7 @@ Due to good impact resistance and durability we use 4 mm thick transparent polyc
 For the base plate we use 19 mm thick black MDF. It gives stability to the case from inside and we use it to mount the pcb and the LED-modules on it. The black color makes a good contrast to the brightness of the LEDs.
 
 #### Back Plate
-For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine. The back plate holds the supply, horn and data sockets as well as the ON/OFF latching momentary switch. You also can add ventilation holes plus grids to maintain a cooling circulation if you want.
+For the back plate we use solid PVC. It is water resistant, light but also durable and easy to machine. The back plate holds the supply, horn and data sockets as well as the ON/OFF latching switch. You also can add ventilation holes plus grids to maintain a cooling circulation if you want.
 
 
 ## Electronics
@@ -89,6 +89,8 @@ You could also choose bigger modules, but be aware you have to handle the higher
 
 At all LED-modules delivered the colors for ground and 12V where interchanged, be aware to solder the sockets accordingly to your LED-modules onto the pcb! You can test the polarity with the help of a 12v supply, just try both options
 
+### Latching Switch
+ to be filled soon...
 
 ### Sockets, Plugs and Cables
 
@@ -98,7 +100,16 @@ to be filled soon...
 
 <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/horn.jpg" width=40% height=40%>
 
-to be filled soon...
+The horn we use is a normal 12v car horn by Hella. We have chosen this horn because it is cheap but also loud. It has no right or wrong polarity so you can install the Ground and 12V wire as you want.
+
+Details:
+
+- Volume: 113dB
+- Voltage: 12v
+- Power consumption: 42W - 3.5A
+- Frequency range: 350Hz - low tone
+
+We assume there will be a starting current higher than the normal current. We haven´t measured it yet but we think it could be around 2 or 3 times higher. This would result in a current of around 10A for a very short time period. The mosfets and the batteries we recommend should handle this pretty well. Also the latching switch have to be capable to handle the current. It is stated with 5A max, but due to the very short time frame the higher current occur it should also resist it. Up to now we hadn´t any issue with it.
 
 ### Functional Overview - Controller
 
