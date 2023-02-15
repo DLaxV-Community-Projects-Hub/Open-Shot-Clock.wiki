@@ -127,7 +127,7 @@ For the RJ45 cable bushing are several options available, some you can find list
 
 * [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html) (old) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
 * [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
-* ** [Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC) **
+* **[Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC)**
 * NE8FDP-R (silver) | NE8MX (silver)
 * NE8FDP-R-B (black) | NE8MX-B (black)
 
