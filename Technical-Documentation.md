@@ -125,11 +125,11 @@ You can also use other combinations of sockets and plugs as well e.g. an suitabl
 
 For the RJ45 cable bushing are several options possible e.g. [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html), [Seetronic SE8FD05](http://www.seetronic.com/productsd-tid-30-pid-565.html) or . You have to see which one is available for you and than you have to check that the dimensions of the through hole of the back plate and the mounting hole spazings are correct. It is recommended to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable. The Seetronic SE8FDYH-16 for example comes with this feature.
 
-Seetronic SE8FDYH-16 (old) --> SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
-Seetronic SE8FDYH-61-B-NS (update) --> SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
-Seetronic SE8FD05 (silver | one-handed) --> SE8MC-05-NEW (silver | one-handed) 
-NE8FDP-R (silver) --> NE8MX (silver)
-NE8FDP-R-B (black) --> NE8MX-B (black)
+Seetronic SE8FDYH-16 (old) | SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
+Seetronic SE8FDYH-61-B-NS (update) | SE8MC-02-B-NEW (black) or SE8MC-02-NEW (silver)
+Seetronic SE8FD05 (silver/one-handed) | SE8MC-05-NEW (silver/one-handed) 
+NE8FDP-R (silver) | NE8MX (silver)
+NE8FDP-R-B (black) | NE8MX-B (black)
 
 ### Horn
 
