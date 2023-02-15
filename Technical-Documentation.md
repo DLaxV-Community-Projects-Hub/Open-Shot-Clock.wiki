@@ -103,7 +103,7 @@ It is possible to plug the socket onto the switch in a reversed orientation. You
 
 #### DC Sockets
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=40% height=40%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=40% height=40%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=30% height=30%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=30% height=30%>
 
 As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varytec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
 
@@ -144,7 +144,9 @@ For the RJ45 cable bushing are several options available, some you can find list
 
 * [NE8FDP-R-B](https://www.neutrik.de/de-de/product/ne8fdp-r-b) (black) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX-B](https://www.neutrik.de/de-de/produkt/ne8mx-b) (black)
 
-You can also find lots of D-Type ethernet sockets and other types on Aliexpress. They are likely less expensive but you have to be sure they meet all requirements. Additionally it´s recommended to use cable carriers which you can assemble without cutting off the RJ45 plug. I mention this because it happend to us that we bought the wrong ones and than we needed the special tooling to assemble the plug back to the cable.
+You can also find lots of [D-Type](https://de.aliexpress.com/w/wholesale-ethernet-socket-d%2525252dtype.html?catId=0&initiative_id=SB_20230215115123&SearchText=ethernet+socket+d-type&spm=a2g0o.productlist.1000002.0) ethernet sockets and [other types](https://de.aliexpress.com/item/1005004719296471.html?spm=a2g0o.productlist.main.49.12014303rqcHKI&algo_pvid=2df53585-c507-46cc-a4e6-ce68dd36af76&aem_p4p_detail=2023021509531411158795321222200008455854&algo_exp_id=2df53585-c507-46cc-a4e6-ce68dd36af76-24&pdp_ext_f=%7B%22sku_id%22%3A%2212000030222959654%22%7D&pdp_npi=3%40dis%21EUR%211.45%211.16%21%21%21%21%21%402102160416764835947633712d074f%2112000030222959654%21sea%21DE%214210020672&curPageLogUid=dG4Z4433fGXW&ad_pvid=2023021509531411158795321222200008455854_5&ad_pvid=2023021509531411158795321222200008455854_5) on Aliexpress. They are likely less expensive but you have to be sure they meet all requirements. Additionally it´s recommended to use cable carriers which you can assemble without cutting off the RJ45 plug. I mention this because it happend to us that we bought the wrong ones and than we needed the special tooling to assemble the plug back to the cable. Please avoid this pitfall.
+
+As cables you can use normal ethernet cables retrofitted with the cable carriers. Make sure the cables are long enough for your purpose. For reference, the average length section of the boards of a boxlacrosse rink  from centre to behind one goal is round about 42m, differences of height not included. Make always sure you have a bit more than you think you will need.
 
 
 ### Horn
