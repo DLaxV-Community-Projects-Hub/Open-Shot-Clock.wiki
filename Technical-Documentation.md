@@ -131,9 +131,18 @@ For the RJ45 cable bushing are several options available, some you can find list
 <img src="http://www.seetronic.com/upload/2022083111134664.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111072239.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111065482.jpg" width=30% height=30%> 
 
 * [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
+
+<img src="http://www.seetronic.com/upload/2022083111211879.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111201194.jpg" width=30% height=30%>
+
 * **[Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC)**
-* NE8FDP-R (silver) | NE8MX (silver)
-* NE8FDP-R-B (black) | NE8MX-B (black)
+
+<img src="https://www.neutrik.de/uploads/media/500x/00/5450-ne8fdp-r.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/08/13298-NE8MX.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%>
+
+* [NE8FDP-R](https://www.neutrik.de/de-de/product/ne8fdp-r) (silver) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX](https://www.neutrik.de/de-de/product/ne8mx) (silver)
+
+<img src="http://www.seetronic.com/upload/2022083111211879.jpg" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/07/12857-NE8MX-B.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%>
+
+* [NE8FDP-R-B](https://www.neutrik.de/de-de/product/ne8fdp-r-b) (black) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX-B](https://www.neutrik.de/de-de/produkt/ne8mx-b) (black)
 
 You can also find lots of D-Type ethernet sockets and other types on Aliexpress. They are likely less expensive but you have to be sure they meet all requirements. Additionally it´s recommended to use cable carriers which you can assemble without cutting off the RJ45 plug. I mention this because it happend to us that we bought the wrong ones and than we needed the special tooling to assemble the plug back to the cable.
 
