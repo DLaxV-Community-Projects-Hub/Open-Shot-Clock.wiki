@@ -81,7 +81,7 @@ For more information about YYNMOS-4 mosfet-modules check out this [documentation
 
 <img src="https://ae01.alicdn.com/kf/H7a00392f404e4280b536b4d8a7e250c4s/4-Teile-los-10-Zoll-7-Segment-Digital-Display-LED-Modul-Gr-e-150-260mm-f.jpg_Q90.jpg_.webp" width=60% height=60%>
 
-As LEDs we use pre-manufactured single-color 12V [10" 7-segment LED-modules from Aliexpress](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu). We have tested several LED options for 5, 12 and 24V like WS2812B/WS2815-stripes, SK6812-striepes, SMD-5054-LED-stripes, P5 Full Color LED-Modul Matrix and the pre-mmanufactred 7-segment LED-modules. The  LED-modules from Aliexpress won the comparison. They are bright but also highly efficient and also very durable/resistible. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best compromise between cost, brightness/visibility, handling and consumption. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright than the white and the red ones, but eventually they could work too, but they are not recommended by us because we don´t really know. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us. The white LED-modules are 13W max consumption for a two digit display resulting in 1.1A current. This mean displaying a '88' in full brightness. For the average consumption we calcualte with a factor of 0.6 resualting in a consumption of 7.8W or 0.66A at around 12V.
+For LEDs we use pre-manufactured single-color 12V [10" 7-segment LED-modules from Aliexpress](https://de.aliexpress.com/item/1005002126565517.html?spm=a2g0o.cart.0.0.202b4ae4v7MJnQ&mp=1&gatewayAdapt=glo2deu). We have tested several LED options for 5, 12 and 24V like WS2812B/WS2815-stripes, SK6812-striepes, SMD-5054-LED-stripes, P5 Full Color LED-Modul Matrix and the pre-mmanufactred 7-segment LED-modules. The  LED-modules from Aliexpress won the comparison. They are bright but also highly efficient and also very durable/resistible. They are coming with a 2-pin plug so we have chosen matching sockets for easy installation on the pcb. They are available in a wide range of different heights and colors. The 10" white LED-modules seem to be the best compromise between cost, brightness/visibility, handling and consumption. White ones are the brightest ones, they are perfectly visible outdoor in sunny conditions. We also tested red LED-modules, they could be a good option, too. We also tested the orange ones, they are less bright than the white and the red ones, but eventually they could work too, but they are not recommended by us because we don´t really know. Please let us know if you can gain experience with them. Other colors seem to be less bright so they are also not recommended by us. The white LED-modules are 13W max consumption for a two digit display resulting in 1.1A current. This mean displaying a '88' in full brightness. For the average consumption we calcualte with a factor of 0.6 resualting in a consumption of 7.8W or 0.66A at around 12V.
 
 You could also choose bigger modules, but be aware you have to handle the higher consumption (electronics capability and battery discharge) and the cases need to be redesigned. This would result in a cost increase.
 
@@ -99,24 +99,31 @@ The momentary latching switch is a good choice because the switch is sufficientl
 
 It is possible to plug the socket onto the switch in a reversed orientation. You have to avoid this!! See the manual in the documentation folder for more information.
 
-### Sockets, Plugs and Cables
+### Cables, Plugs and Sockets
 
-#### DC Sockets
+#### DC Cables
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=30% height=30%><img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=30% height=30%>
+All cables we used inside and outside the case for DC purpose of one display are build from one very tough 5 m outdoor DC 15A max Cable extension. So we cut it in peaces, round about 2.5 m for DC IN with the 12V car connector on one side. There is a fuse holder inside the connector. The Fuse can be changed to your needs. For the connection between display and horn we cut off round about 1.5 m and the last meter is cut in half for inside installation. The car connector socket we do not need. To make the inside cable more flexibel you can take of the black cable insulation. For a more clean cable management it you might want to cut the taken off insulation in several 10 mm peaces and put them back on the two wires with a distances of about 5 cm.
 
-As the best available socket and plug combination we identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs. In terms of saving money we decided to use the Varytec eqivalent products. For DC in we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket for horn out the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm). Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+#### DC Plugs and Sockets
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%>
+
+As the best available plug and socket combination for our project we have identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust and convenient outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs.
+
+In terms of saving money we decided to use the Varytec equivalent products by [Thomann](https://www.thomann.de/gb/index.html). For not EU based purchase you can use the original products by Neutrik or other equivalents.
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=20% height=20%>
+
+ For DC IN we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. This combination is normal D-Type style.
+
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=20% height=20%>
+
+For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PF](https://www.thomann.de/de/varytec_real_pf.htm) plug and the [Neutrik SCNAC-MPX](https://www.neutrik.de/de-de/product/scnac-mpx) sealing. Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
 
 Attention!! Never ever connect mains power to the display directly!!
 
 You can also use other combinations of sockets and plugs as well e.g. an suitable XLR product series. 
-
-#### DC Plugs
-
-
-
-#### DC Cables
-
 
 
 #### RJ45 Sockets and Data Cables
