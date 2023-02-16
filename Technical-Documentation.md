@@ -93,7 +93,7 @@ At all LED-modules delivered the colors for ground and 12V where interchanged, b
 
 <img src="https://m.media-amazon.com/images/I/51TzHRcAG1L._AC_SL1000_.jpg" width=40% height=40%> <img src="https://m.media-amazon.com/images/I/51ZuHIDKgML._AC_SL1000_.jpg" width=40% height=40%>
 
-The momentary latching switch is a good choice because the switch is sufficiently protected against impact damage. We also tested switches which were far more outside of the case. They got damaged after some time. It is also nice that it indicates the display is turned on or off by the integrated light. So when an issue occurs it helps you to find out where the problem might come from, is it inside or outside the display. The momentary latching switch comes with its own socket with preassembled colored cables. This is convenient, you can connect it easily to the display-pcb terminals (don´t forget the terminal ferrules) or you might want to choose an installation between the DC input socket and the display-pcb, as you like. Attention. If you want to gain more space for the installation you could also use the blade sockets for the installation without using the preassembled socket. 
+The [momentary latching switch](https://www.amazon.de/dp/B07QM53HK6/ref=emc_b_5_t?th=1) is a good choice because the switch is sufficiently protected against impact damage. We also tested switches which were far more outside of the case. They got damaged after some time. It is also nice that it indicates the display is turned on or off by the integrated light. So when an issue occurs it helps you to find out where the problem might come from, is it inside or outside the display. The momentary latching switch comes with its own socket with preassembled colored cables. This is convenient, you can connect it easily to the display-pcb terminals (don´t forget the terminal ferrules) or you might want to choose an installation between the DC input socket and the display-pcb, as you like. If you want to gain more space for the installation you could also use the blade sockets for the installation without using the preassembled socket. 
 
 #### Attention!!
 
@@ -107,24 +107,25 @@ All cables we used inside and outside the case for DC purpose of one display are
 
 #### DC Plugs and Sockets
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%>
-
 As the best available plug and socket combination for our project we have identified the [Neutrik PowerCON TRUE1 connectors series](https://www.neutrik.de/de-de/neutrik/produkte/powercon). We know they are normally used for mains power, but they are the most robust and convenient outdoor connectors we could find so we just use them with two instead of three headers. Make sure you connect the same pins on the socket and the plugs.
 
 In terms of saving money we decided to use the Varytec equivalent products by [Thomann](https://www.thomann.de/gb/index.html). For not EU based purchase you can use the original products by Neutrik or other equivalents.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=20% height=20%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=30% height=30%>
 
  For DC IN we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket with the [Varytec Real PF](https://www.thomann.de/de/varytec_real_pf.htm) plug and the [Neutrik SCNAC-MPX](https://www.neutrik.de/de-de/product/scnac-mpx) sealing. This combination is normal D-Type style.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=20% height=20%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=30% height=30%>
 
-For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. Be aware they are not the same size like the normal D-Type sockets. 
 
-Attention!! Never ever connect mains power to the display directly!!
+For the installation inside the display case please use blade sockets for the connection to the bushing and insulated terminal ferrules for the connection to the terminals on the display-pcb. For the assembly of the outside cables just follow the instructions.
 
-You can also use other combinations of sockets and plugs as well e.g. an suitable XLR product series. 
+You can also use other combinations of sockets and plugs as well e.g. an suitable XLR product series or others. 
 
+#### Attention!!
+
+Never ever connect mains power to the display directly!!
 
 #### RJ45 Sockets and Data Cables
 
