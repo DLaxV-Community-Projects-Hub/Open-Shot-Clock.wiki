@@ -486,7 +486,8 @@ You don´t need a waterproof bag for this batterie, but it´s recommended to pla
 
 ### Tripod
 
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Tripod_set.JPG" width=60% height=60%>
 
-
+For easy setup and better visibility on the field we use professional speaker stands with a 35 mm rod like this [set](https://www.thomann.de/gb/millenium_bs2211b_mkii_set.htm?shp=eyJjb3VudHJ5IjoiZ2IiLCJjdXJyZW5jeSI6NCwibGFuZ3VhZ2UiOjJ9&reload=1). When you setting it up you have to be aware of the risk that it can fall down and hurt people when it gets windy or it is not set up properly. Make sure this won´t happen.
 
 
