@@ -435,6 +435,18 @@ Print Plate: Smooth Metal
   - Bed First layer: 70 °C
   - Bed Other layers: 60 °C
 
+## Webserver and Settings
+
+### Webserver
+
+Both Lora 32 set up a webserver. You can join their WiFi and enter some setting sides, the OTA update side and at the controller WiFi also a controller interface.
+
+Addresses:
+- Test Page: 192.168.4.1
+- Channel Change: 192.168.4.1/channel/
+- Settings (Brightness): 192.168.4.1/settings/
+- OTA Updates: 192.168.4.1/update/
+- Controller Interface (only controller WiFi): 192.168.4.1/controller/
 
 ## Accessories
 
