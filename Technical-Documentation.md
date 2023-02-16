@@ -113,13 +113,13 @@ As the best available plug and socket combination for our project we have identi
 
 In terms of saving money we decided to use the Varytec equivalent products by [Thomann](https://www.thomann.de/gb/index.html). For not EU based purchase you can use the original products by Neutrik or other equivalents.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=20% height=20%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=20% height=20%>
 
- For DC IN we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. This combination is normal D-Type style.
+ For DC IN we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket with the [Varytec Real PF](https://www.thomann.de/de/varytec_real_pf.htm) plug and the [Neutrik SCNAC-MPX](https://www.neutrik.de/de-de/product/scnac-mpx) sealing. This combination is normal D-Type style.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=20% height=20%>
+<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=20% height=20%>
 
-For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PF](https://www.thomann.de/de/varytec_real_pf.htm) plug and the [Neutrik SCNAC-MPX](https://www.neutrik.de/de-de/product/scnac-mpx) sealing. Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
+For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. Be aware they are not the same size for the through hole and the mounting hole spacing. For protecting the sockets when the displays are not in use we also install the corresponding sealing cabs.
 
 Attention!! Never ever connect mains power to the display directly!!
 
