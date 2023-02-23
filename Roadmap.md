@@ -12,5 +12,5 @@ In this project we faced some technology challenges so we decided we need at min
 - choose a reliable wireless connection technology and integrate it in the design
 - add a cheap and easy wire connection technology
 - make the case design durable but also not too expensive and easily to build and also easy to handle
-- make the UI and controller handling intuitive and easy accessible 
+- design the UI/UX and controller handling intuitive and easy accessible 
 
