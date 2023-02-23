@@ -77,6 +77,11 @@ Because our horn is just in use for very short time frames we don´t need the he
 
 For more information about YYNMOS-4 mosfet-modules check out this [documentation](https://robojax.com/learn/arduino/?vid=robojax_YYNMOS-4_MOSFET_PWM) by Robojax.
 
+#### Diodes
+
+The two 1N4004 diodes are integrated as so called "[flyback diodes](https://en.wikipedia.org/wiki/Flyback_diode)". The are places across the two potential inductive loads (horn/fan) we switch with the mosfets. This eliminates the sudden voltage spike seen across this inductive loads when we switch them off. Be attentive to install them properly polarized.
+
+
 ### LEDs
 
 <img src="https://ae01.alicdn.com/kf/H7a00392f404e4280b536b4d8a7e250c4s/4-Teile-los-10-Zoll-7-Segment-Digital-Display-LED-Modul-Gr-e-150-260mm-f.jpg_Q90.jpg_.webp" width=60% height=60%>
