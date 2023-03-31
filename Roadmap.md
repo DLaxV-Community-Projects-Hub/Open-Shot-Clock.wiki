@@ -2,7 +2,7 @@
 
 In this project we faced some technology challenges so we decided we need at minimum three development stages. Going this way we guaranteed sufficient testing to enable the best design decisions in order to meet our high requirements.
 
-![Open Shot Clock - Roadmap](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/roadmap.png)
+![Open Shot Clock - Roadmap](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/roadmap.pptx.png)
 
 # Most challenging goals
 
