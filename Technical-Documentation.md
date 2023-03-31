@@ -2,12 +2,15 @@
 
 The Mark3 is the current design state. In the following documentation we try to give you some additional technical information on how the Open Shot Clock is designed and build.
 
-
-## Case Hardware
-
-### Overview
+## Overview
 
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.pptx.svg)
+Natural Aluminum
+
+![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_black_overview.pptx.svg)
+Black Anodized Aluminum
+
+## Case Hardware
 
 ### The Frame
 The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. This grooves are used for mounting the front and back plate and the centre MDF plate where the electronics are mounted on.  In the future we plan to develop a  frame made of phenolic resin coated plywood as an additional design option to reduce material costs.
