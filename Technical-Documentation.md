@@ -4,11 +4,12 @@ The Mark3 is the current design state. In the following documentation we try to 
 
 ## Overview
 
+**Natural Aluminum**
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_overview.pptx.svg)
-Natural Aluminum
 
+**Black Anodized Aluminum**
 ![Case Overview](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/case_black_overview.pptx.svg)
-Black Anodized Aluminum
+
 
 ## Case Hardware
 
