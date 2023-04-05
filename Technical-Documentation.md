@@ -16,18 +16,17 @@ The Mark3 is the current design state. In the following documentation we try to 
 The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) connected by 3d-printed corner joints. The profiles have three grooves of 8 mm width each. This grooves are used for mounting the front and back plate and the centre MDF plate where the electronics are mounted on.  In the future we plan to develop a  frame made of phenolic resin coated plywood as an additional design option to reduce material costs.
 
 #### Extrusion Profile
-![extrusion profile cross section view](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Extrusion_Profile.JPG)
+[[/assets/Extrusion_Profile.JPG]]
 
 The [profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) are maximally durable and easy to work with. They are 120 mm wide, 16 mm high and available in natural aluminium silver or black anodized.
 
 #### Corner Joints
-![corner joints](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Corner_Joints.JPG)
-
+[[/assets/Corner_Joints.JPG]]
 The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other suppliers than our local german supplier please make shure all measures like edge radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the bolds, but we think they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
 
 ### Plates
 
-![plates](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/Plates.JPG)
+[[/assets/Plates.JPG]]
 
 #### Front Plate
 Due to good impact resistance and durability we use 4 mm thick transparent polycarbonate plates.
@@ -43,11 +42,11 @@ For the back plate we use solid PVC. It is water resistant, light but also durab
 
 ### Functional Overview - Display
 
-![functional overview display](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_display.pptx.svg)
+[[/assets/functional_overview_display.pptx.svg]]
 
 ### PCB Display
 
-![PCB Display](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Display.pptx.svg)
+[[/assets/PCB_Display.pptx.svg]]
 
 #### Micro Controller
 We take a Heltec Lora 32 v2.1 433 mhz (ESP32 with  Lora Module) as the brain and wireless communicator. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. In the current state of the software the Lora module is just listening for incoming massages containing the number to display and the brightness in which the display should do it. The Lora 32 also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air). Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update the pin configuration changed and the V3 is not compatible with the current design. This issue has to be tackled in the future.
@@ -119,11 +118,11 @@ As the best available plug and socket combination for our project we have identi
 
 In terms of saving money we decided to use the Varytec equivalent products by [Thomann](https://www.thomann.de/gb/index.html). For not EU based purchase you can use the original products by Neutrik or other equivalents.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=30% height=30%>
+<img src="assets/Varytec_Real_CM.JPG" width=20% height=20%> <img src="assets/Varytec_Real_PF.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/07/3797-SCNAC-MPX_closed.png?v=3-0?v=201608011354" width=30% height=30%>
 
  For DC IN we take the [Varytec Real CM](https://www.thomann.de/de/varytec_real_cm.htm) socket with the [Varytec Real PF](https://www.thomann.de/de/varytec_real_pf.htm) plug and the [Neutrik SCNAC-MPX](https://www.neutrik.de/de-de/product/scnac-mpx) sealing. This combination is normal D-Type style.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=30% height=30%>
+<img src="assets/Varytec_Real_CF.JPG" width=20% height=20%> <img src="assets/Varytec_Real_PM.JPG" width=20% height=20%> <img src="https://www.neutrik.de/uploads/media/500x/06/3796-SCNAC-FPX_open.png?v=2-0?v=201608011354" width=30% height=30%>
 
 For horn out we use the [Varytec Real CF](https://www.thomann.de/de/varytec_real_cf.htm) socket with the [Varytec Real PM](https://www.thomann.de/de/varytec_real_pm.htm) plug and the [Neutrik SCNAC-FPX](https://www.neutrik.de/de-de/product/scnac-fpx) sealing. Be aware they are not the same size like the normal D-Type sockets. 
 
@@ -167,7 +166,7 @@ As cables you can use normal ethernet cables retrofitted with the cable carriers
 
 ### Horn
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/horn.jpg" width=40% height=40%>
+<img src="assets/horn.jpg" width=40% height=40%>
 
 The horn we use is a normal 12v car horn by Hella. We have chosen this horn because it is cheap but also loud. It has no right or wrong polarity so you can install the Ground and 12V wire as you want.
 
@@ -182,19 +181,19 @@ We assume there will be a starting current higher than the normal current. We ha
 
 ### Functional Overview - Controller
 
-![functional overview controller](https://github.com/Shot-Clock-DLaxV/Open-Shot-Clock/blob/main/assets/functional_overview_controller.pptx.svg)
+[[/assets/functional_overview_controller.pptx.svg]]
 
 ### PCB Controller Upper
 
-![PCB Controller Upper](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Controller_Upper.pptx.svg)
+[[/assets/PCB_Controller_Upper.pptx.svg]]
 
 ### PCB Controller Lower
 
-![PCB Controller Lower](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Controller_Lower.pptx.svg)
+[[/assets/PCB_Controller_Lower.pptx.svg]]
 
 ### PCB Junction
 
-![PCB Junction](https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/PCB_Junction.pptx.svg)
+[[/assets/PCB_Junction.pptx.svg]]
 
 #### Micro Controller
 We take a Heltec Lora 32 v2.1 (ESP32 with  Lora Module) as the brain and wireless communicator. It counts down and can process button inputs to control the shot clock. It is important to use 433 mhz Lora modules because they are not as sensitive to disturbances as boards with higher frequencies. In the current state of the software the Lora module is just sending massages containing the number to display and the brightness in which the display should do it. It also runs a local Wifi network to make changes in the settings by smart phone or laptop and browser. It also offers the possibility to do firmware updates OTA (over the air) and control the Shot Clock. Recently Heltec published an upgrade of the Heltec Lora 23 board (V3). Due to the update Pin configuration changed and the V3 is not compatible. This issue has to be tackled in the future.
@@ -232,11 +231,11 @@ Nevertheless you can use any other material for 3d printing which meets the abov
 
 #### Lower and Upper Corner Joints
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_corner_joint.jpg" width=70% height=70%>
+<img src="assets/3d_printed_corner_joint.jpg" width=70% height=70%>
 
 I put one upper and one lower corner joint each on the plater for one print. Due to the geometry of the parts they tend to warp during print so I´ve added the pretty big wind shield. 
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Corner_Joints.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
@@ -272,11 +271,11 @@ Print Plate: Textured Metal
 
 #### Tripod Flange
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_flange.jpg" width=70% height=70%>
+<img src="assets/3d_printed_flange.jpg" width=70% height=70%>
 
 I put only one flange on the plater for one print and printed the inner part of the flange separately. To avoid scratches while assembling the part I orientated the seams to the back of the part. A wind shield should not be necessary.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Flange.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Flange.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
@@ -308,11 +307,11 @@ Print Plate: Textured Metal
 
 #### Ventilation Grid
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_ventilation_grid.jpg" width=70% height=70%>
+<img src="assets/3d_printed_ventilation_grid.jpg" width=70% height=70%>
 
 If you want you can print more than one grid in one go. 
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
@@ -341,11 +340,11 @@ Print Plate: Textured Metal
 
 #### Type and Socket Plates
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Type_Socket_Plate.png" width=70% height=70%>
+<img src="assets/Screenshot_PrusaSlicer_Type_Socket_Plate.png" width=70% height=70%>
 
 I put one Type Plate and one Socket Plate on one Plater. Be aware that the Type Plate is not the same for both, it differs in the No. of the Shot Clock. 
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Ventilation_Grid.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
@@ -375,7 +374,7 @@ Print Plate: Textured Metal
 
 ### Controller Shells
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Controller_Case.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Controller_Case.png" width=100% height=100%>
 
 Print Plate: Textured Metal
 
@@ -403,11 +402,11 @@ Print Plate: Textured Metal
 
 ### Sealings Corner Joint
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/3d_printed_sealings_corner_joints.jpg" width=100% height=100%>
+<img src="assets/3d_printed_sealings_corner_joints.jpg" width=100% height=100%>
 
 For most sealings we used the TPU [Flex 45 Sample 50g](https://die-3d-druckerei.de/produkt/flex-45-sample-50g) filament by TND3D. Buying a whole spool would be by far to much, even the sample is sufficient for more sealings than you need for two sets of displays. This TPU filament is shore 45D which is equivalent to round aboud 94A. It is pretty hard, maybe too hard but on the other hand this filament is relative easy to print.
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Screenshot_PrusaSlicer_Sealings_Corner_Joints.png" width=100% height=100%>
+<img src="assets/Screenshot_PrusaSlicer_Sealings_Corner_Joints.png" width=100% height=100%>
 
 Print Plate: Smooth Metal
 
@@ -506,7 +505,7 @@ You don´t need a waterproof bag for this batterie, but it´s recommended to pla
 
 ### Tripod
 
-<img src="https://github.com/DLaxV-Community-Projects-Hub/Open-Shot-Clock/blob/main/assets/Tripod_set.JPG" width=60% height=60%>
+<img src="assets/Tripod_set.JPG" width=60% height=60%>
 
 For easy setup and better visibility on the field we use professional speaker stands with a 35 mm rod like this [set](https://www.thomann.de/gb/millenium_bs2211b_mkii_set.htm?shp=eyJjb3VudHJ5IjoiZ2IiLCJjdXJyZW5jeSI6NCwibGFuZ3VhZ2UiOjJ9&reload=1). When you setting it up you have to be aware of the risk that it can fall down and hurt people when it gets windy or it is not set up properly. Make sure this won´t happen.
 
