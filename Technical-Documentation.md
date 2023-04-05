@@ -21,7 +21,9 @@ The Frame is build of [aluminium extrusion profiles](https://www.dold-mechatroni
 The [profiles](https://www.dold-mechatronik.de/Aluminum-profile-16x120E-I-type-groove-8) are maximally durable and easy to work with. They are 120 mm wide, 16 mm high and available in natural aluminium silver or black anodized.
 
 #### Corner Joints
+
 [[/assets/Corner_Joints.JPG]]
+
 The corner joints are 3d-printed. They are specially designed for the aluminium extrusion profiles form Dold Mechatronics. When you use other suppliers than our local german supplier please make shure all measures like edge radiuses match. If not you have to adopt the design to your needs. The profiles and corner joints are connected by M5 metric bolds. To make the connection water proof sealings are added between the joints and the profiles. We have also tested sealings for the bolds, but we think they are not really necessary. For printing the corner joints heat and impact resistant material is recommended.
 
 ### Plates
@@ -138,26 +140,27 @@ Never ever connect mains power to the display directly!!
 
 For the RJ45 cable bushing are several options available, some you can find listed below with the matching retrofit cable carriers. The cable carriers make the connection waterproof and protects the plug against ripping out and damage the plug.  You have to see which one of them suits your needs best and is also available for you. Most options are designed matching the D-Type dimensions which we integrated to our design. If you choose one which is not D-Type than you have to adjust the design of the socket plate. It is required to use a RJ45 cable bushing with a 90° socket inside. Some sealing protection is also suitable for outdoor use. 
 
+* [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html) (old) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
 
 <img src="http://www.seetronic.com/upload/2022083111092163.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111072239.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111065482.jpg" width=30% height=30%> 
 
-* [Seetronic SE8FDYH-16](http://www.seetronic.com/productsd-tid-29-pid-554.html) (old) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
+* [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
 
 <img src="http://www.seetronic.com/upload/2022083111134664.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111072239.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111065482.jpg" width=30% height=30%> 
 
-* [Seetronic SE8FDYH-61-B-NS](http://www.seetronic.com/productsd-tid-29-pid-560.html) (update) | [SE8MC-02-B-NEW](http://www.seetronic.com/productsd-tid-29-pid-550.html) (black) or [SE8MC-02-NEW](http://www.seetronic.com/productsd-tid-29-pid-549.html) (silver)
+* **[Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC) - we recommend this one**
 
 <img src="http://www.seetronic.com/upload/2022083111211879.jpg" width=30% height=30%> <img src="http://www.seetronic.com/upload/2022083111201194.jpg" width=30% height=30%>
 
-* **[Seetronic SE8FD05-2](http://www.seetronic.com/productsd-tid-30-pid-565.html) (silver/one-hand-upgrade of SE8FDH) | [SE8MC-05-NEW](http://www.seetronic.com/productsd-tid-30-pid-563.html) (silver/one-handed SE8MC) - we recommend this one**
-
-<img src="https://www.neutrik.de/uploads/media/500x/00/5450-ne8fdp-r.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/08/13298-NE8MX.jpg?v=1-0?v=201608011354" width=30% height=30%>
-
 * [NE8FDP-R](https://www.neutrik.de/de-de/product/ne8fdp-r) (silver) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX](https://www.neutrik.de/de-de/product/ne8mx) (silver)
 
-<img src="https://www.neutrik.de/uploads/media/500x/00/5470-ne8fdp-r-b.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.com/uploads/media/500x/08/13298-etherCON_NE8MX_persp%20front.png?v=3-0" width=30% height=30%>
+<img src="https://www.neutrik.de/uploads/media/500x/00/5450-ne8fdp-r.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.com/uploads/media/500x/08/13298-etherCON_NE8MX_persp%20front.png?v=3-0" width=30% height=30%>
 
 * [NE8FDP-R-B](https://www.neutrik.de/de-de/product/ne8fdp-r-b) (black) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX-B](https://www.neutrik.de/de-de/produkt/ne8mx-b) (black)
+
+<img src="https://www.neutrik.de/uploads/media/500x/00/5470-ne8fdp-r-b.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.com/uploads/media/500x/07/12857-etherCON_NE8MX-B_persp%20front.png?v=2-0" width=30% height=30%>
+
+
 
 You can also find lots of [D-Type](https://de.aliexpress.com/w/wholesale-ethernet-socket-d%2525252dtype.html?catId=0&initiative_id=SB_20230215115123&SearchText=ethernet+socket+d-type&spm=a2g0o.productlist.1000002.0) ethernet sockets and [other types](https://de.aliexpress.com/item/1005004719296471.html?spm=a2g0o.productlist.main.49.12014303rqcHKI&algo_pvid=2df53585-c507-46cc-a4e6-ce68dd36af76&aem_p4p_detail=2023021509531411158795321222200008455854&algo_exp_id=2df53585-c507-46cc-a4e6-ce68dd36af76-24&pdp_ext_f=%7B%22sku_id%22%3A%2212000030222959654%22%7D&pdp_npi=3%40dis%21EUR%211.45%211.16%21%21%21%21%21%402102160416764835947633712d074f%2112000030222959654%21sea%21DE%214210020672&curPageLogUid=dG4Z4433fGXW&ad_pvid=2023021509531411158795321222200008455854_5&ad_pvid=2023021509531411158795321222200008455854_5) on Aliexpress. They are likely less expensive but you have to be sure they meet all requirements. Additionally it´s recommended to use cable carriers which you can assemble without cutting off the RJ45 plug. I mention this because it happend to us that we bought the wrong ones and than we needed the special tooling to assemble the plug back to the cable. Please avoid this pitfall.
 
