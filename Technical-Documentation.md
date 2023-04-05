@@ -155,7 +155,7 @@ For the RJ45 cable bushing are several options available, some you can find list
 
 * [NE8FDP-R](https://www.neutrik.de/de-de/product/ne8fdp-r) (silver) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX](https://www.neutrik.de/de-de/product/ne8mx) (silver)
 
-<img src="https://www.neutrik.de/uploads/media/500x/00/5470-ne8fdp-r-b.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/07/12857-NE8MX-B.jpg?v=1-0?v=201608011354" width=30% height=30%>
+<img src="https://www.neutrik.de/uploads/media/500x/00/5470-ne8fdp-r-b.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.de/uploads/media/500x/04/13344-SE8FD-TOP.jpg?v=1-0?v=201608011354" width=30% height=30%> <img src="https://www.neutrik.com/uploads/media/500x/08/13298-etherCON_NE8MX_persp%20front.png?v=3-0" width=30% height=30%>
 
 * [NE8FDP-R-B](https://www.neutrik.de/de-de/product/ne8fdp-r-b) (black) + [SE8FD-TOP](https://www.neutrik.de/de-de/produkt/se8fd-top) | [NE8MX-B](https://www.neutrik.de/de-de/produkt/ne8mx-b) (black)
 
@@ -189,7 +189,7 @@ We assume there will be a starting current higher than the normal current. We ha
 
 ### PCB Controller Lower
 
-[[/assets/PCB_Controller_Lower.pptx.svg]]
+[[/assets/PCB_Controller_lower.pptx.svg]]
 
 ### PCB Junction
 
