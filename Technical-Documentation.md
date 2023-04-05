@@ -8,7 +8,7 @@ The Mark3 is the current design state. In the following documentation we try to 
 [[assets/case_overview.pptx.svg]]
 
 **Black Anodized Aluminum**
-[[case_black_overview.pptx.svg]]
+[[assets/case_black_overview.pptx.svg]]
 
 ## Case Hardware
 
