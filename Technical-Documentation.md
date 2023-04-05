@@ -169,7 +169,7 @@ As cables you can use normal ethernet cables retrofitted with the cable carriers
 
 ### Horn
 
-<img src="assets/horn.jpg" width=35% height=35%> <img src="assets/horn2.JPG" width=40% height=40%>
+<img src="assets/horn.jpg" width=30% height=30%> <img src="assets/horn2.JPG" width=40% height=40%>
 
 The horn we use is a normal 12v car horn by Hella. We have chosen this horn because it is cheap but also loud. It has no right or wrong polarity so you can install the Ground and 12V wire as you want.
 
